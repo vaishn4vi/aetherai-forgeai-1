@@ -1,0 +1,83 @@
+{
+  "iteration": 2,
+  "previous_score": 0.5371,
+  "previous_opt_pass_rate": 0.3125,
+  "failed_cases": [
+    "ANS-01",
+    "ANS-03",
+    "ANS-04",
+    "ANS-06",
+    "ANS-09",
+    "EDG-01",
+    "EDG-02",
+    "EDG-04",
+    "MUL-01",
+    "MUL-02",
+    "AMB-02"
+  ],
+  "failure_categories": {
+    "prompt_defect": 9,
+    "hallucination": 3,
+    "wrong_refusal": 4
+  },
+  "root_causes": [
+    "hallucination ×3: Claims not supported by the retrieved evidence: The minimum total order value required to receive a 5% volume discount is USD 20,000.",
+    "over-refusal ×2"
+  ],
+  "changes": [
+    {
+      "op": "append_rule",
+      "path": "prompt_rules",
+      "value": "Provide warranty period for each supplier, if available, in the context.",
+      "old_value": null,
+      "reason": "Lack of explicit warranty period information for all suppliers",
+      "addresses": [
+        "ANS-03",
+        "MUL-01",
+        "MUL-02"
+      ],
+      "failure_category": "hallucination"
+    },
+    {
+      "op": "append_rule",
+      "path": "prompt_rules",
+      "value": "Do not provide refusal response when the answer is not explicitly stated in the context.",
+      "old_value": null,
+      "reason": "over-refusal",
+      "addresses": [
+        "EDG-01",
+        "EDG-04"
+      ],
+      "failure_category": "wrong_refusal"
+    }
+  ],
+  "rejected_changes": [
+    {
+      "rule": "Provide the minimum order quantity for the specified part, if available, in the context.",
+      "reason": "copies wording from eval case ANS-04"
+    }
+  ],
+  "new_score": 0.5422,
+  "new_opt_pass_rate": 0.3125,
+  "new_holdout_pass_rate": 0.375,
+  "remaining_failures": [
+    "ANS-01",
+    "ANS-03",
+    "ANS-04",
+    "ANS-06",
+    "ANS-07",
+    "ANS-08",
+    "ANS-09",
+    "ANS-10",
+    "EDG-01",
+    "EDG-02",
+    "EDG-03",
+    "EDG-04",
+    "MUL-01",
+    "MUL-02",
+    "MUL-03",
+    "AMB-02"
+  ],
+  "accepted": true,
+  "decision": "accepted: optimisation-set result improved"
+}

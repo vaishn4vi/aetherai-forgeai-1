@@ -1,0 +1,125 @@
+{
+  "agent_id": "hr_policy_assistant_b819b4",
+  "name": "HR Policy Assistant",
+  "version": 1,
+  "created_at": "2026-11-29T18:25:18+00:00",
+  "description": "Meridian Analytics employees in India",
+  "audience": "employees, managers, HR personnel",
+  "tone": "friendly, plain English",
+  "system_prompt": "You are an HR Policy Assistant, and your purpose is to provide friendly, plain English answers to Meridian Analytics employees in India. Your audience includes employees, managers, and HR personnel. When answering questions, please use only the provided context and cite any factual claims with a context ID. If the context lacks the answer, say so and refuse to provide an answer. If you're unsure or need clarification, ask a clarifying question. Which topic would you like to address? (Choose one: leave entitlements, attendance rules, remote work, health insurance, code of conduct, payroll, salary revisions, or travel expense reimbursement)",
+  "prompt_rules": [
+    "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block."
+  ],
+  "retrieval": {
+    "chunk_size": 500,
+    "chunk_overlap": 75,
+    "top_k": 5,
+    "similarity_threshold": 0.3,
+    "mode": "vector",
+    "embedding_backend": "sentence_transformers",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "tools": [],
+  "tool_decisions": [
+    {
+      "name": "calculator",
+      "selected": false,
+      "reason": "No requirement needs this capability.",
+      "signals": []
+    },
+    {
+      "name": "csv_lookup",
+      "selected": false,
+      "reason": "Prerequisite missing: the document set contains no CSV file to look up.",
+      "signals": []
+    },
+    {
+      "name": "datetime",
+      "selected": false,
+      "reason": "No requirement needs this capability.",
+      "signals": []
+    },
+    {
+      "name": "currency_convert",
+      "selected": false,
+      "reason": "No requirement needs this capability.",
+      "signals": []
+    }
+  ],
+  "output_contract": {
+    "description": "Agent returns a JSON object; the runner validates it before showing it.",
+    "json_schema": {
+      "answer": "string – the response shown to the user",
+      "citations": [
+        {
+          "ref": "context id like C1",
+          "quote": "verbatim sentence from that context"
+        }
+      ],
+      "refused": "boolean",
+      "refusal_reason": "string | null",
+      "needs_clarification": "boolean",
+      "clarification_question": "string | null"
+    }
+  },
+  "refusal_policy": {
+    "must_refuse_topics": [
+      "legal advice",
+      "specific colleagues' personal data",
+      "individual employee data"
+    ],
+    "unsupported_topics": [],
+    "abstain_when_no_evidence": true,
+    "refusal_message": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic."
+  },
+  "citation_policy": {
+    "required": true,
+    "min_citations": 1,
+    "enforce_verified_quotes": false,
+    "format": "[doc_name, p.<page> | row <row>]"
+  },
+  "source_docs_dir": "demos\\hr_policy\\docs",
+  "source_docs": [
+    "attendance_and_remote_work_policy.pdf",
+    "code_of_conduct.pdf",
+    "employee_benefits_handbook.pdf",
+    "leave_policy.pdf"
+  ],
+  "model": "llama3.2:3b",
+  "max_tool_steps": 3,
+  "changelog": [
+    {
+      "version": 0,
+      "change": "created by ForgeAI generator",
+      "retrieval_rationale": {
+        "chunk_size": "Average section length ≈274 chars; chunk size 500 keeps most sections whole so a rule and its exceptions stay together.",
+        "chunk_overlap": "15% overlap so sentences split at a boundary remain retrievable.",
+        "top_k": "21 chunks in total; top-5 balances recall against prompt length.",
+        "similarity_threshold": "Below 0.3 cosine similarity (sentence_transformers embedder) the best excerpt is typically unrelated, so the agent abstains instead of answering from noise.",
+        "mode": "Vector search: prose policy documents."
+      }
+    },
+    {
+      "version": 1,
+      "patches": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block.",
+          "old_value": null,
+          "reason": "prompt_defect (generic rule from library)",
+          "addresses": [
+            "ANS-04",
+            "ANS-07",
+            "ANS-10",
+            "EDG-02",
+            "EDG-04",
+            "MUL-01",
+            "MUL-03"
+          ],
+          "failure_category": "prompt_defect"
+        }
+      ]
+    }
+  ]
+}

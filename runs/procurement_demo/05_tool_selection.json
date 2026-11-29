@@ -1,0 +1,44 @@
+[
+  {
+    "name": "calculator",
+    "selected": true,
+    "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+    "signals": [
+      "calculated",
+      "compare",
+      "quantity",
+      "totals"
+    ]
+  },
+  {
+    "name": "csv_lookup",
+    "selected": true,
+    "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+    "signals": [
+      "availability",
+      "catalogue",
+      "inventory",
+      "stock",
+      "supplier"
+    ]
+  },
+  {
+    "name": "datetime",
+    "selected": true,
+    "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+    "signals": [
+      "date",
+      "validity"
+    ]
+  },
+  {
+    "name": "currency_convert",
+    "selected": true,
+    "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+    "signals": [
+      "conversion",
+      "currencies",
+      "currency"
+    ]
+  }
+]

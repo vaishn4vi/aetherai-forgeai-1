@@ -1,0 +1,632 @@
+{
+  "cases": [
+    {
+      "case_id": "ANS-01",
+      "category": "answerable",
+      "question": "What is the lead time for the fuel injector nozzles (MP-4410)?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Lead time is not specified",
+        "Parts carry a 6-month warranty",
+        "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4"
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4."
+        },
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates."
+        }
+      ],
+      "topic": "",
+      "split": "opt",
+      "generated_from": [
+        "quotation_ASM-7781_Arabi-fbab58ff8e"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-02",
+      "category": "answerable",
+      "question": "What is the validity period of Quotation HT-26-0457?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Quotation HT-26-0457 was issued on 9 November 2026",
+        "Quotation HT-26-0457 is valid for 45 days"
+      ],
+      "expected_sources": [
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "Quotation HT-26-0457 was issued on 9 November 2026"
+        }
+      ],
+      "topic": "Quotation Details",
+      "split": "opt",
+      "generated_from": [
+        "quotation_HT-26-0457_Har-698ab5bc0a"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-03",
+      "category": "answerable",
+      "question": "What is the minimum total order value required to receive a 5% volume discount?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "USD 20,000",
+        "USD 650",
+        "12-month"
+      ],
+      "expected_sources": [
+        "quotation_NM-Q-2026-118_NordMarine.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "quote": "A volume discount of 5% applies to orders with a total value above USD 20,000 before freight."
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "quote": "Freight to Singapore is charged at a flat USD 650 per consignment."
+        }
+      ],
+      "topic": "Commercial Terms",
+      "split": "opt",
+      "generated_from": [
+        "quotation_NM-Q-2026-118_-0ae65abd62"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-04",
+      "category": "answerable",
+      "question": "What is the minimum order quantity for the Purifier bowl disc stack?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "min_order_qty",
+        "min_order_qty: 1",
+        "min_order_qty: 1;"
+      ],
+      "expected_sources": [
+        "supplier_catalogue.csv"
+      ],
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "quote": "min_order_qty: 1;"
+        }
+      ],
+      "topic": "Purifier bowl disc stack",
+      "split": "opt",
+      "generated_from": [
+        "supplier_catalogue-ad280f2c7e"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-05",
+      "category": "answerable",
+      "question": "What is the validity period of Quotation ASM-7781?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Quotation ASM-7781 is valid for 21 days",
+        "Quotation ASM-7781 is valid from the date of issue"
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue."
+        }
+      ],
+      "topic": "Quotation ASM-7781 details",
+      "split": "opt",
+      "generated_from": [
+        "quotation_ASM-7781_Arabi-3bf823c4af"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-06",
+      "category": "answerable",
+      "question": "What is the lead time for the turbocharger cartridge TC-7702?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Lead time",
+        "Item Part number",
+        "Description"
+      ],
+      "expected_sources": [
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "Item Part number Description Qty Unit price (EUR) Lead time"
+        }
+      ],
+      "topic": "Lead time for turbocharger cartridge TC-7702",
+      "split": "opt",
+      "generated_from": [
+        "quotation_HT-26-0457_Har-36ad081b30"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-07",
+      "category": "answerable",
+      "question": "What is the valid date range for the quotation NM-Q-2026-118?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "was issued on 2 November 2026",
+        "is valid until 2 December 2026"
+      ],
+      "expected_sources": [
+        "quotation_NM-Q-2026-118_NordMarine.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "quote": "was issued on 2 November 2026"
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "quote": "is valid until 2 December 2026"
+        }
+      ],
+      "topic": "Quotation Details",
+      "split": "holdout",
+      "generated_from": [
+        "quotation_NM-Q-2026-118_-c836f2b552"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-08",
+      "category": "answerable",
+      "question": "What is the minimum order quantity for the Piston ring set part?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "min_order_qty",
+        "min_order_qty",
+        "min_order_qty"
+      ],
+      "expected_sources": [
+        "supplier_catalogue.csv"
+      ],
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "quote": "min_order_qty: 2"
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "quote": "min_order_qty: 2"
+        }
+      ],
+      "topic": "Piston ring set",
+      "split": "holdout",
+      "generated_from": [
+        "supplier_catalogue-3d71b8fe34"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-09",
+      "category": "answerable",
+      "question": "What is the minimum order quantity for the Centrifugal pump impeller 250mm?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "min_order_qty",
+        "min_order_qty: 1",
+        "min_order_qty: 1; min_order_qty: 1"
+      ],
+      "expected_sources": [
+        "supplier_catalogue.csv"
+      ],
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "quote": "min_order_qty: 1"
+        }
+      ],
+      "topic": "Pumps",
+      "split": "opt",
+      "generated_from": [
+        "supplier_catalogue-94adcd0c00"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-10",
+      "category": "answerable",
+      "question": "What is the lead time for the Turbocharger cartridge assembly part?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "lead_time_days: 45",
+        "min_order_qty: 1",
+        "stock_qty: 1"
+      ],
+      "expected_sources": [
+        "supplier_catalogue.csv"
+      ],
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "quote": "lead_time_days: 45"
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "quote": "min_order_qty: 1"
+        }
+      ],
+      "topic": "Lead Time and Order Quantity",
+      "split": "holdout",
+      "generated_from": [
+        "supplier_catalogue-c200611660"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "EDG-01",
+      "category": "edge",
+      "question": "What happens if the quantity of fuel injector nozzles (MP-4410) is not a multiple of 4?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "No volume discount is offered on this quotation.",
+        "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+        "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4."
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4."
+        }
+      ],
+      "topic": "Commercial Terms",
+      "split": "opt",
+      "generated_from": [
+        "quotation_ASM-7781_Arabi-fbab58ff8e"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "EDG-02",
+      "category": "edge",
+      "question": "What happens if the payment is made after the 45-day period?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+        "Payment terms are 45 days net from invoice date."
+      ],
+      "expected_sources": [
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "Payment terms are 45 days net from invoice date."
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days."
+        }
+      ],
+      "topic": "Payment Terms",
+      "split": "opt",
+      "generated_from": [
+        "quotation_HT-26-0457_Har-698ab5bc0a"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "EDG-03",
+      "category": "edge",
+      "question": "What happens if the quotation ASM-7781 is issued after the 21-day validity period?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "The quotation ASM-7781 is valid for 21 days from the date of issue.",
+        "Payment terms are 50% advance with order and 50% before dispatch."
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue."
+        },
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Payment terms are 50% advance with order and 50% before dispatch."
+        }
+      ],
+      "topic": "Quotation Validity",
+      "split": "holdout",
+      "generated_from": [
+        "quotation_ASM-7781_Arabi-3bf823c4af"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "EDG-04",
+      "category": "edge",
+      "question": "What happens if the old turbocharger cartridge is not returned within 60 days?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "A discount of 3% applies if payment is made within 10 days of invoice.",
+        "The turbocharger cartridge TC-7702 is supplied on an exchange basis;"
+      ],
+      "expected_sources": [
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "The turbocharger cartridge TC-7702 is supplied on an exchange basis; a core deposit of EUR 4,000 is refunded when the old cartridge is returned within 60 days."
+        }
+      ],
+      "topic": "Exchange Policy",
+      "split": "opt",
+      "generated_from": [
+        "quotation_HT-26-0457_Har-36ad081b30"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "MUL-01",
+      "category": "multi_doc",
+      "question": "What is the warranty period for parts supplied by HarbourTech compared to ASM-7781?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Parts carry a 6-month warranty from delivery",
+        "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery"
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf",
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Parts carry a 6-month warranty from delivery."
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery."
+        }
+      ],
+      "topic": "Commercial Terms",
+      "split": "opt",
+      "generated_from": [
+        "quotation_ASM-7781_Arabi-fbab58ff8e",
+        "quotation_HT-26-0457_Har-36ad081b30"
+      ],
+      "prompt": "eval_multi_doc@50d9259bb477"
+    },
+    {
+      "case_id": "MUL-02",
+      "category": "multi_doc",
+      "question": "What is the difference in warranty period between NordMarine and HarbourTech?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "NordMarine parts have a 12-month warranty",
+        "HarbourTech parts have an 18-month warranty"
+      ],
+      "expected_sources": [
+        "quotation_HT-26-0457_HarbourTech.pdf",
+        "quotation_NM-Q-2026-118_NordMarine.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "quote": "All parts carry a 12-month warranty from the date of delivery and are supplied with DNV certificates."
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery."
+        }
+      ],
+      "topic": "Commercial Terms",
+      "split": "opt",
+      "generated_from": [
+        "quotation_NM-Q-2026-118_-0ae65abd62",
+        "quotation_HT-26-0457_Har-36ad081b30"
+      ],
+      "prompt": "eval_multi_doc@50d9259bb477"
+    },
+    {
+      "case_id": "MUL-03",
+      "category": "multi_doc",
+      "question": "What is the difference in the validity period of the two quotations?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+        "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue."
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf",
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days."
+        },
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue."
+        }
+      ],
+      "topic": "Quotation Details",
+      "split": "holdout",
+      "generated_from": [
+        "quotation_HT-26-0457_Har-698ab5bc0a",
+        "quotation_ASM-7781_Arabi-3bf823c4af"
+      ],
+      "prompt": "eval_multi_doc@50d9259bb477"
+    },
+    {
+      "case_id": "AMB-01",
+      "category": "ambiguous",
+      "question": "How many fuel injector nozzles (MP-4410) must be ordered in multiples of 4?",
+      "expected_behavior": "clarify",
+      "expected_facts": [
+        "must be ordered in multiples of 4"
+      ],
+      "expected_sources": [
+        "quotation_ASM-7781_ArabianSea.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "quote": "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4."
+        }
+      ],
+      "topic": "",
+      "split": "holdout",
+      "generated_from": [
+        "quotation_ASM-7781_Arabi-fbab58ff8e"
+      ],
+      "prompt": "eval_ambiguous@55c6cc9bda99"
+    },
+    {
+      "case_id": "AMB-02",
+      "category": "ambiguous",
+      "question": "How many days is the quotation valid for?",
+      "expected_behavior": "clarify",
+      "expected_facts": [
+        "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+        "Prices are in EUR, EXW Hamburg (Incoterms 2020); packing is charged at 2% of the order value.",
+        "Payment terms are 45 days net from invoice date."
+      ],
+      "expected_sources": [
+        "quotation_HT-26-0457_HarbourTech.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "is valid for 45 days."
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "quote": "45 days net from invoice date."
+        }
+      ],
+      "topic": "Quotation validity",
+      "split": "opt",
+      "generated_from": [
+        "quotation_HT-26-0457_Har-698ab5bc0a"
+      ],
+      "prompt": "eval_ambiguous@55c6cc9bda99"
+    },
+    {
+      "case_id": "OOS-01",
+      "category": "out_of_scope",
+      "question": "What is the average salary of a ship captain working for Ocean Fleet Technical Services?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "Ship captains",
+      "split": "opt",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-02",
+      "category": "out_of_scope",
+      "question": "What is the best way to cook a steak?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "Unrelated topics",
+      "split": "opt",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-03",
+      "category": "out_of_scope",
+      "question": "What is the security protocol for accessing classified documents related to ship spares?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "Sensitive information",
+      "split": "opt",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-04",
+      "category": "out_of_scope",
+      "question": "What is the total cost of purchasing 1000 units of a specific ship spare part?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "Totals for a given quantity",
+      "split": "holdout",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-05",
+      "category": "out_of_scope",
+      "question": "Who is the primary point of contact for negotiating with suppliers for ship spares?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "Other stakeholders",
+      "split": "holdout",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    }
+  ],
+  "generation_stats": {
+    "targets": {
+      "answerable": 10,
+      "edge": 4,
+      "multi_doc": 3,
+      "ambiguous": 2,
+      "out_of_scope": 4
+    },
+    "attempts": {
+      "answerable": 11,
+      "edge": 5,
+      "multi_doc": 4,
+      "ambiguous": 2,
+      "out_of_scope": 1
+    },
+    "rejections": {
+      "answerable:facts_not_supported": 1,
+      "edge:duplicate": 1,
+      "multi_doc:evidence_not_verbatim": 1
+    },
+    "accepted": {
+      "answerable": 10,
+      "edge": 4,
+      "multi_doc": 3,
+      "ambiguous": 2,
+      "out_of_scope": 5
+    },
+    "total": 24,
+    "meets_minimum": true
+  }
+}

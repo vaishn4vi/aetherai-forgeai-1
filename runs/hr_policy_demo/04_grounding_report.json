@@ -1,0 +1,223 @@
+{
+  "topics": [
+    {
+      "topic": "leave entitlements",
+      "status": "supported",
+      "max_similarity": 0.361,
+      "evidence": [
+        {
+          "doc": "leave_policy.pdf",
+          "chunk_id": "leave_policy-c3255d9d45",
+          "quote": "Full-time employees accrue 18 days of earned leave per leave year, credited at 1.5 days per month.",
+          "similarity": 0.255
+        },
+        {
+          "doc": "leave_policy.pdf",
+          "chunk_id": "leave_policy-c3255d9d45",
+          "quote": "Employees on probation accrue earned leave from their joining date but may use it only after completing 3 months of service.",
+          "similarity": 0.255
+        },
+        {
+          "doc": "leave_policy.pdf",
+          "chunk_id": "leave_policy-c3255d9d45",
+          "quote": "A maximum of 9 unused earned leave days can be carried forward to the next leave year.",
+          "similarity": 0.255
+        }
+      ],
+      "rationale": "The excerpts provide detailed information on leave entitlements, including earned leave, parental leave, other leave, and sick leave.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "attendance rules",
+      "status": "supported",
+      "max_similarity": 0.474,
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "chunk_id": "attendance_and_remote_wo-9bcacc7cd0",
+          "quote": "Core collaboration hours are 10:00 to 16:00 IST; employees must be available during core hours on working days.",
+          "similarity": 0.327
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "chunk_id": "attendance_and_remote_wo-9941db3659",
+          "quote": "A grace period of 15 minutes is allowed after the start of core hours.",
+          "similarity": 0.322
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+          "quote": "Unplanned absence must be reported to the reporting manager before 11:00 IST on the day of absence.",
+          "similarity": 0.31
+        }
+      ],
+      "rationale": "These excerpts provide specific details about attendance rules, including core collaboration hours, grace periods, reporting requirements, and attendance recording procedures.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "remote work",
+      "status": "supported",
+      "max_similarity": 0.596,
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "chunk_id": "attendance_and_remote_wo-88f22c5604",
+          "quote": "Employees who have completed probation may work remotely for up to 2 days per week with prior approval from their reporting manager.",
+          "similarity": 0.596
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "chunk_id": "attendance_and_remote_wo-88f22c5604",
+          "quote": "Fully remote arrangements require written approval from the department head and the HR business partner.",
+          "similarity": 0.596
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "chunk_id": "attendance_and_remote_wo-88f22c5604",
+          "quote": "Employees working remotely must be reachable on the company chat tool during core hours.",
+          "similarity": 0.596
+        }
+      ],
+      "rationale": "These excerpts provide specific details about remote work policies, including approval requirements, working hours, and employee responsibilities.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "health insurance",
+      "status": "supported",
+      "max_similarity": 0.55,
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+          "quote": "All full-time employees are covered by a group health insurance family floater of INR 5,00,000 per year, covering the employee, spouse and up to two children.",
+          "similarity": 0.55
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+          "quote": "Group term life insurance cover equal to 3 times the annual fixed CTC is provided to every full-time employee.",
+          "similarity": 0.55
+        }
+      ],
+      "rationale": "These excerpts provide specific details about the health insurance coverage, including the amount and coverage scope.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "code of conduct",
+      "status": "supported",
+      "max_similarity": 0.554,
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "chunk_id": "code_of_conduct-53b69fb6d1",
+          "quote": "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident.",
+          "similarity": 0.376
+        },
+        {
+          "doc": "code_of_conduct.pdf",
+          "chunk_id": "code_of_conduct-53b69fb6d1",
+          "quote": "Retaliation against anyone who raises a complaint in good faith is a disciplinary offence.",
+          "similarity": 0.376
+        },
+        {
+          "doc": "code_of_conduct.pdf",
+          "chunk_id": "code_of_conduct-83b6344f0f",
+          "quote": "Employees must disclose any outside employment, directorship or financial interest in a supplier or competitor to HR using the conflict-of-interest declaration form.",
+          "similarity": 0.222
+        }
+      ],
+      "rationale": "These excerpts provide specific information about the company's code of conduct, including procedures for reporting sexual harassment and disclosing conflicts of interest.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "payroll",
+      "status": "supported",
+      "max_similarity": 0.425,
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-7143c518d6",
+          "quote": "Each full-time employee has a learning allowance of INR 25,000 per financial year for approved courses and certifications.",
+          "similarity": 0.326
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-7143c518d6",
+          "quote": "Courses costing more than INR 10,000 require pre-approval from the reporting manager.",
+          "similarity": 0.326
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-e6c4210de6",
+          "quote": "Gratuity is payable on separation after completion of 5 years of continuous service, in accordance with the Payment of Gratuity Act.",
+          "similarity": 0.296
+        }
+      ],
+      "rationale": "These excerpts provide specific, usable facts about the company's learning allowance and retirement benefits policies.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "salary revisions",
+      "status": "supported",
+      "max_similarity": 0.35,
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-7143c518d6",
+          "quote": "Each full-time employee has a learning allowance of INR 25,000 per financial year for approved courses and certifications.",
+          "similarity": 0.263
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-e6c4210de6",
+          "quote": "The company contributes to the Employees' Provident Fund as required by law.",
+          "similarity": 0.221
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-e6c4210de6",
+          "quote": "Gratuity is payable on separation after completion of 5 years of continuous service, in accordance with the Payment of Gratuity Act.",
+          "similarity": 0.221
+        }
+      ],
+      "rationale": "These excerpts provide specific information about salary revisions, including learning allowances, retirement benefits, and gratuity policies.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "travel expense reimbursement",
+      "status": "supported",
+      "max_similarity": 0.268,
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-7143c518d6",
+          "quote": "Each full-time employee has a learning allowance of INR 25,000 per financial year for approved courses and certifications.",
+          "similarity": 0.215
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "chunk_id": "employee_benefits_handbo-6f85c7e730",
+          "quote": "Employees can claim up to INR 1,500 per month as a fitness benefit for gym or sports memberships.",
+          "similarity": 0.19
+        }
+      ],
+      "rationale": "The excerpts provide specific details about the learning allowance and fitness benefit, which are relevant to travel expense reimbursement.",
+      "decided_by": "llm+verified_quote"
+    }
+  ],
+  "supported": [
+    "leave entitlements",
+    "attendance rules",
+    "remote work",
+    "health insurance",
+    "code of conduct",
+    "payroll",
+    "salary revisions",
+    "travel expense reimbursement"
+  ],
+  "partial": [],
+  "unsupported": [],
+  "coverage_ratio": 1.0,
+  "decision": "proceed",
+  "recommendations": []
+}

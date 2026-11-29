@@ -1,0 +1,26 @@
+[
+  {
+    "name": "calculator",
+    "selected": false,
+    "reason": "No requirement needs this capability.",
+    "signals": []
+  },
+  {
+    "name": "csv_lookup",
+    "selected": false,
+    "reason": "Prerequisite missing: the document set contains no CSV file to look up.",
+    "signals": []
+  },
+  {
+    "name": "datetime",
+    "selected": false,
+    "reason": "No requirement needs this capability.",
+    "signals": []
+  },
+  {
+    "name": "currency_convert",
+    "selected": false,
+    "reason": "No requirement needs this capability.",
+    "signals": []
+  }
+]

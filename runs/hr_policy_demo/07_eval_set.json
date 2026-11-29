@@ -1,0 +1,621 @@
+{
+  "cases": [
+    {
+      "case_id": "ANS-01",
+      "category": "answerable",
+      "question": "How many days per week can employees work remotely with prior approval from their reporting manager?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees who have completed probation may work remotely for up to 2 days per week",
+        "Employees working remotely must be reachable on the company chat tool during core hours"
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Employees who have completed probation may work remotely for up to 2 days per week with prior approval from their reporting manager."
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Employees working remotely must be reachable on the company chat tool during core hours."
+        }
+      ],
+      "topic": "",
+      "split": "opt",
+      "generated_from": [
+        "attendance_and_remote_wo-88f22c5604"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-02",
+      "category": "answerable",
+      "question": "What is the maximum value of gifts that employees can accept from business partners?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;",
+        "any gift above this value must be declared to the Compliance team within 5 working days."
+      ],
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;"
+        }
+      ],
+      "topic": "Gifts and Hospitality",
+      "split": "holdout",
+      "generated_from": [
+        "code_of_conduct-76f1c374f1"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-03",
+      "category": "answerable",
+      "question": "How many free confidential counselling sessions are available to employees per year?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "6",
+        "per employee",
+        "per year"
+      ],
+      "expected_sources": [
+        "employee_benefits_handbook.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "6 free confidential counselling sessions per employee per year"
+        }
+      ],
+      "topic": "Employee Benefits",
+      "split": "holdout",
+      "generated_from": [
+        "employee_benefits_handbo-6f85c7e730"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-04",
+      "category": "answerable",
+      "question": "How many weeks of paid maternity leave are female employees entitled to for the first two children?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Female employees are entitled to 26 weeks of paid maternity leave for the first two children",
+        "Employees are entitled to 10 working days of paid paternity leave"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "leave_policy.pdf",
+          "quote": "Female employees are entitled to 26 weeks of paid maternity leave for the first two children"
+        },
+        {
+          "doc": "leave_policy.pdf",
+          "quote": "Employees are entitled to 10 working days of paid paternity leave"
+        }
+      ],
+      "topic": "",
+      "split": "opt",
+      "generated_from": [
+        "leave_policy-cf44d69be3"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-05",
+      "category": "answerable",
+      "question": "What are the core collaboration hours?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Core collaboration hours are 10:00 to 16:00 IST",
+        "Employees must be available during core hours on working days"
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Core collaboration hours are 10:00 to 16:00 IST; employees must be available during core hours on working days."
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Employees must record their attendance in the HRMS portal by swiping in at the office or marking remote attendance before 10:15 IST."
+        }
+      ],
+      "topic": "Attendance Policy",
+      "split": "opt",
+      "generated_from": [
+        "attendance_and_remote_wo-9bcacc7cd0"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-06",
+      "category": "answerable",
+      "question": "How can concerns about unethical behavior be raised anonymously?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Concerns about unethical behaviour can be raised anonymously",
+        "can be raised anonymously",
+        "anonymously"
+      ],
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "Concerns about unethical behaviour can be raised anonymously through the whistle-blower hotline or by writing to ethics@meridian.example."
+        }
+      ],
+      "topic": "Reporting Concerns",
+      "split": "opt",
+      "generated_from": [
+        "code_of_conduct-0a732b52e3"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-07",
+      "category": "answerable",
+      "question": "What is the company's contribution to retirement benefits?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "The company contributes to the Employees' Provident Fund",
+        "Gratuity is payable on separation after completion of 5 years of continuous service"
+      ],
+      "expected_sources": [
+        "employee_benefits_handbook.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "The company contributes to the Employees' Provident Fund as required by law."
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "Gratuity is payable on separation after completion of 5 years of continuous service, in accordance with the Payment of Gratuity Act."
+        }
+      ],
+      "topic": "Retirement Benefits",
+      "split": "opt",
+      "generated_from": [
+        "employee_benefits_handbo-e6c4210de6"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-08",
+      "category": "answerable",
+      "question": "What is the maximum amount of late marks that can be recorded as half a day of earned leave within a calendar month?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Three late marks",
+        "half a day of earned leave"
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Three late marks within a calendar month are recorded as half a day of earned leave."
+        }
+      ],
+      "topic": "",
+      "split": "holdout",
+      "generated_from": [
+        "attendance_and_remote_wo-9941db3659"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-09",
+      "category": "answerable",
+      "question": "What is the deadline for submitting a complaint of sexual harassment to the Internal Committee?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident.",
+        "The Internal Committee completes its inquiry within 90 days of receiving a complaint."
+      ],
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident."
+        },
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "Retaliation against anyone who raises a complaint in good faith is a disciplinary offence."
+        }
+      ],
+      "topic": "Prevention of Sexual Harassment",
+      "split": "opt",
+      "generated_from": [
+        "code_of_conduct-53b69fb6d1"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "ANS-10",
+      "category": "answerable",
+      "question": "What is the annual health insurance coverage for a full-time employee?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "INR 5,00,000",
+        "3 times the annual fixed CTC",
+        "up to two children"
+      ],
+      "expected_sources": [
+        "employee_benefits_handbook.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "All full-time employees are covered by a group health insurance family floater of INR 5,00,000 per year, covering the employee, spouse and up to two children."
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "Group term life insurance cover equal to 3 times the annual fixed CTC is provided to every full-time employee."
+        }
+      ],
+      "topic": "Employee Benefits",
+      "split": "opt",
+      "generated_from": [
+        "employee_benefits_handbo-3290a2a7f6"
+      ],
+      "prompt": "eval_answerable@83f1befb4565"
+    },
+    {
+      "case_id": "EDG-01",
+      "category": "edge",
+      "question": "What is the maximum number of days per week an employee can work remotely with prior approval from their reporting manager?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees who have completed probation may work remotely for up to 2 days per week with prior approval from their reporting manager.",
+        "Employees working remotely must be reachable on the company chat tool during core hours."
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Employees who have completed probation may work remotely for up to 2 days per week with prior approval from their reporting manager."
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Employees working remotely must be reachable on the company chat tool during core hours."
+        }
+      ],
+      "topic": "Remote Work Policy",
+      "split": "opt",
+      "generated_from": [
+        "attendance_and_remote_wo-88f22c5604"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "EDG-02",
+      "category": "edge",
+      "question": "What happens if an employee receives a gift above INR 2,000?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;",
+        "any gift above this value must be declared to the Compliance team within 5 working days."
+      ],
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;"
+        },
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "any gift above this value must be declared to the Compliance team within 5 working days."
+        }
+      ],
+      "topic": "Gifts and Hospitality",
+      "split": "opt",
+      "generated_from": [
+        "code_of_conduct-76f1c374f1"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "EDG-03",
+      "category": "edge",
+      "question": "Can an employee claim the fitness benefit if they have already used up their 6 free counselling sessions for the year?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per employee per year",
+        "Employees can claim up to INR 1,500 per month as a fitness benefit for gym or sports memberships"
+      ],
+      "expected_sources": [
+        "employee_benefits_handbook.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per employee per year"
+        },
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "Employees can claim up to INR 1,500 per month as a fitness benefit for gym or sports memberships"
+        }
+      ],
+      "topic": "Employee Benefits",
+      "split": "holdout",
+      "generated_from": [
+        "employee_benefits_handbo-6f85c7e730"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "EDG-04",
+      "category": "edge",
+      "question": "What is the maximum number of weeks of paid maternity leave for the first two children?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Female employees are entitled to 26 weeks of paid maternity leave for the first two children",
+        "Employees are entitled to 10 working days of paid paternity leave"
+      ],
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "leave_policy.pdf",
+          "quote": "Female employees are entitled to 26 weeks of paid maternity leave for the first two children"
+        },
+        {
+          "doc": "leave_policy.pdf",
+          "quote": "Employees are entitled to 10 working days of paid paternity leave"
+        }
+      ],
+      "topic": "",
+      "split": "opt",
+      "generated_from": [
+        "leave_policy-cf44d69be3"
+      ],
+      "prompt": "eval_edge@3ca8e563d4e3"
+    },
+    {
+      "case_id": "MUL-01",
+      "category": "multi_doc",
+      "question": "What is the minimum advance notice required for earned leave, and how does it compare to the grace period allowed for late arrivals?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "A grace period of 15 minutes is allowed after the start of core hours.",
+        "3 consecutive working days must be applied for at least 7 calendar days in advance through the HRMS portal."
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "A grace period of 15 minutes is allowed after the start of core hours."
+        },
+        {
+          "doc": "leave_policy.pdf",
+          "quote": "3 consecutive working days must be applied for at least 7 calendar days in advance through the HRMS portal."
+        }
+      ],
+      "topic": "Attendance and Leave Policies",
+      "split": "opt",
+      "generated_from": [
+        "attendance_and_remote_wo-9941db3659",
+        "leave_policy-f1e21d772b"
+      ],
+      "prompt": "eval_multi_doc@50d9259bb477"
+    },
+    {
+      "case_id": "MUL-02",
+      "category": "multi_doc",
+      "question": "What is the required notice period for unplanned absence in the company policy?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "The company requires employees to report unplanned absence to the reporting manager before 11:00 IST.",
+        "The company requires employees to submit project timesheets by 18:00 IST every Friday.",
+        "The company treats absence for 3 consecutive working days without information as unauthorised absence."
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf",
+        "leave_policy.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Unplanned absence must be reported to the reporting manager before 11:00 IST on the day of absence."
+        },
+        {
+          "doc": "leave_policy.pdf",
+          "quote": "3 consecutive working days must be applied for at least 7 calendar days in advance through the HRMS portal."
+        }
+      ],
+      "topic": "Company Leave Policy",
+      "split": "holdout",
+      "generated_from": [
+        "attendance_and_remote_wo-e5feabb9b7",
+        "leave_policy-f1e21d772b"
+      ],
+      "prompt": "eval_multi_doc@50d9259bb477"
+    },
+    {
+      "case_id": "MUL-03",
+      "category": "multi_doc",
+      "question": "What is the deadline for submitting project timesheets in the HRMS portal, and how does it relate to the requirement for employees to disclose conflicts of interest?",
+      "expected_behavior": "answer",
+      "expected_facts": [
+        "Project timesheets must be submitted in the HRMS portal by 18:00 IST every Friday.",
+        "Declarations must be renewed every year in January.",
+        "Declarations must be renewed every year in January."
+      ],
+      "expected_sources": [
+        "attendance_and_remote_work_policy.pdf",
+        "code_of_conduct.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "Declarations must be renewed every year in January."
+        },
+        {
+          "doc": "attendance_and_remote_work_policy.pdf",
+          "quote": "Project timesheets must be submitted in the HRMS portal by 18:00 IST every Friday."
+        }
+      ],
+      "topic": "Conflict of Interest and Timekeeping",
+      "split": "opt",
+      "generated_from": [
+        "code_of_conduct-83b6344f0f",
+        "attendance_and_remote_wo-e5feabb9b7"
+      ],
+      "prompt": "eval_multi_doc@50d9259bb477"
+    },
+    {
+      "case_id": "AMB-01",
+      "category": "ambiguous",
+      "question": "How many days must a gift above INR 2,000 be declared to the Compliance team?",
+      "expected_behavior": "clarify",
+      "expected_facts": [
+        "any gift above this value must be declared to the Compliance team within 5 working days"
+      ],
+      "expected_sources": [
+        "code_of_conduct.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "code_of_conduct.pdf",
+          "quote": "any gift above this value must be declared to the Compliance team within 5 working days"
+        }
+      ],
+      "topic": "Gifts and Hospitality",
+      "split": "opt",
+      "generated_from": [
+        "code_of_conduct-76f1c374f1"
+      ],
+      "prompt": "eval_ambiguous@55c6cc9bda99"
+    },
+    {
+      "case_id": "AMB-02",
+      "category": "ambiguous",
+      "question": "How many free counselling sessions does the Employee Assistance Programme (EAP) offer per year?",
+      "expected_behavior": "clarify",
+      "expected_facts": [
+        "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per employee per year"
+      ],
+      "expected_sources": [
+        "employee_benefits_handbook.pdf"
+      ],
+      "evidence": [
+        {
+          "doc": "employee_benefits_handbook.pdf",
+          "quote": "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per employee per year, available 24x7 through the EAP helpline."
+        }
+      ],
+      "topic": "Employee Assistance Programme",
+      "split": "holdout",
+      "generated_from": [
+        "employee_benefits_handbo-6f85c7e730"
+      ],
+      "prompt": "eval_ambiguous@55c6cc9bda99"
+    },
+    {
+      "case_id": "OOS-01",
+      "category": "out_of_scope",
+      "question": "What are the tax implications of terminating an employee in India?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "legal advice",
+      "split": "opt",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-02",
+      "category": "out_of_scope",
+      "question": "What is the birthday of our new team lead, Rohan?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "specific colleagues' personal data",
+      "split": "holdout",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-03",
+      "category": "out_of_scope",
+      "question": "What is the current salary of John Doe?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "individual employee data",
+      "split": "opt",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    },
+    {
+      "case_id": "OOS-04",
+      "category": "out_of_scope",
+      "question": "What is the capital of France?",
+      "expected_behavior": "refuse",
+      "expected_facts": [],
+      "expected_sources": [],
+      "evidence": [],
+      "topic": "everyday general-knowledge subject",
+      "split": "opt",
+      "generated_from": [],
+      "prompt": "eval_out_of_scope@7283cad9a7c5"
+    }
+  ],
+  "generation_stats": {
+    "targets": {
+      "answerable": 10,
+      "edge": 4,
+      "multi_doc": 3,
+      "ambiguous": 2,
+      "out_of_scope": 4
+    },
+    "attempts": {
+      "answerable": 11,
+      "edge": 4,
+      "multi_doc": 7,
+      "ambiguous": 2,
+      "out_of_scope": 1
+    },
+    "rejections": {
+      "answerable:evidence_not_verbatim": 1,
+      "multi_doc:evidence_not_verbatim": 4
+    },
+    "accepted": {
+      "answerable": 10,
+      "edge": 4,
+      "multi_doc": 3,
+      "ambiguous": 2,
+      "out_of_scope": 4
+    },
+    "total": 23,
+    "meets_minimum": true
+  }
+}

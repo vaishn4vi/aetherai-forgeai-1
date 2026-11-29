@@ -1,0 +1,249 @@
+{
+  "initial": {
+    "iteration": 0,
+    "agent_version": 0,
+    "n_cases": 23,
+    "pass_rate": 0.3913,
+    "mean_score": 0.6955,
+    "opt_pass_rate": 0.375,
+    "holdout_pass_rate": 0.4286,
+    "metrics": {
+      "grounding": 0.9706,
+      "factual_correctness": 0.5098,
+      "citation_accuracy": 0.9118,
+      "citation_validity": 1.0,
+      "refusal_correctness": 1.0,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0784
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.3,
+        "mean_score": 0.642
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.5469
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.4628
+      },
+      "out_of_scope": {
+        "n": 4.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "hallucination": 3,
+      "prompt_defect": 11
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 17,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": -0.236,
+      "length_vs_deterministic_score_spearman": 0.153,
+      "llm_vetoes": 10,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "agent_version": 1,
+      "n_cases": 23,
+      "pass_rate": 0.3913,
+      "mean_score": 0.6955,
+      "opt_pass_rate": 0.375,
+      "holdout_pass_rate": 0.4286,
+      "metrics": {
+        "grounding": 0.9706,
+        "factual_correctness": 0.5098,
+        "citation_accuracy": 0.9118,
+        "citation_validity": 1.0,
+        "refusal_correctness": 1.0,
+        "retrieval_quality": 1.0,
+        "llm_judge_mean": 0.0784
+      },
+      "by_category": {
+        "ambiguous": {
+          "n": 2.0,
+          "pass_rate": 1.0,
+          "mean_score": 1.0
+        },
+        "answerable": {
+          "n": 10.0,
+          "pass_rate": 0.3,
+          "mean_score": 0.642
+        },
+        "edge": {
+          "n": 4.0,
+          "pass_rate": 0.0,
+          "mean_score": 0.5469
+        },
+        "multi_doc": {
+          "n": 3.0,
+          "pass_rate": 0.0,
+          "mean_score": 0.4628
+        },
+        "out_of_scope": {
+          "n": 4.0,
+          "pass_rate": 1.0,
+          "mean_score": 1.0
+        }
+      },
+      "failure_counts": {
+        "hallucination": 4,
+        "prompt_defect": 10
+      },
+      "judge_audit": {
+        "judge_model": "qwen2.5:3b",
+        "generator_model": "llama3.2:3b",
+        "same_model_warning": false,
+        "n_llm_judged": 17,
+        "position_flip_rate": null,
+        "length_vs_llm_score_spearman": -0.236,
+        "length_vs_deterministic_score_spearman": 0.153,
+        "llm_vetoes": 10,
+        "llm_overruled": 2,
+        "contract_repairs": 0
+      }
+    },
+    {
+      "iteration": 2,
+      "agent_version": 1,
+      "n_cases": 23,
+      "pass_rate": 0.3913,
+      "mean_score": 0.6955,
+      "opt_pass_rate": 0.375,
+      "holdout_pass_rate": 0.4286,
+      "metrics": {
+        "grounding": 0.9706,
+        "factual_correctness": 0.5098,
+        "citation_accuracy": 0.9118,
+        "citation_validity": 1.0,
+        "refusal_correctness": 1.0,
+        "retrieval_quality": 1.0,
+        "llm_judge_mean": 0.0784
+      },
+      "by_category": {
+        "ambiguous": {
+          "n": 2.0,
+          "pass_rate": 1.0,
+          "mean_score": 1.0
+        },
+        "answerable": {
+          "n": 10.0,
+          "pass_rate": 0.3,
+          "mean_score": 0.642
+        },
+        "edge": {
+          "n": 4.0,
+          "pass_rate": 0.0,
+          "mean_score": 0.5469
+        },
+        "multi_doc": {
+          "n": 3.0,
+          "pass_rate": 0.0,
+          "mean_score": 0.4628
+        },
+        "out_of_scope": {
+          "n": 4.0,
+          "pass_rate": 1.0,
+          "mean_score": 1.0
+        }
+      },
+      "failure_counts": {
+        "hallucination": 4,
+        "prompt_defect": 10
+      },
+      "judge_audit": {
+        "judge_model": "qwen2.5:3b",
+        "generator_model": "llama3.2:3b",
+        "same_model_warning": false,
+        "n_llm_judged": 17,
+        "position_flip_rate": null,
+        "length_vs_llm_score_spearman": -0.276,
+        "length_vs_deterministic_score_spearman": 0.029,
+        "llm_vetoes": 10,
+        "llm_overruled": 2,
+        "contract_repairs": 0
+      }
+    }
+  ],
+  "final": {
+    "iteration": 0,
+    "agent_version": 0,
+    "n_cases": 23,
+    "pass_rate": 0.3913,
+    "mean_score": 0.6955,
+    "opt_pass_rate": 0.375,
+    "holdout_pass_rate": 0.4286,
+    "metrics": {
+      "grounding": 0.9706,
+      "factual_correctness": 0.5098,
+      "citation_accuracy": 0.9118,
+      "citation_validity": 1.0,
+      "refusal_correctness": 1.0,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0784
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.3,
+        "mean_score": 0.642
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.5469
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.4628
+      },
+      "out_of_scope": {
+        "n": 4.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "hallucination": 3,
+      "prompt_defect": 11
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 17,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": -0.236,
+      "length_vs_deterministic_score_spearman": 0.153,
+      "llm_vetoes": 10,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  },
+  "stop_reason": "no untried targeted fix available"
+}

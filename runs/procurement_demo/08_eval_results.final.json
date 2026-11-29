@@ -1,0 +1,2344 @@
+{
+  "iteration": 2,
+  "agent_version": 2,
+  "results": [
+    {
+      "case_id": "ANS-01",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the lead time for the fuel injector nozzles (MP-4410)?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The lead time for the fuel injector nozzles (MP-4410) is 28 days.",
+        "citations": [
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "quote": "Lead time",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-6d04e9624e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.7996
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-a9fdb75022",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.7903
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.4857
+          },
+          {
+            "chunk_id": "supplier_catalogue-95ef4c0acc",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0306,
+            "vector_similarity": 0.4366
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-48f1e5ee3e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0304,
+            "vector_similarity": 0.6189
+          },
+          {
+            "chunk_id": "supplier_catalogue-3d6760c962",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0301,
+            "vector_similarity": 0.4172
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 22644.874099991284,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "Parts carry a 6-month warranty",
+          "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 65,
+        "best_similarity": 0.7996,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "The lead time for the fuel injector nozzles (MP-4410) is 28 days."
+          ],
+          "reasoning": "The candidate answer contains a claim about the lead time that is not supported by any of the provided reference facts or evidence. The reference facts do not mention anything about the lead time for the fuel injector nozzles (MP-4410)."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5367,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: Parts carry a 6-month warranty; Fuel injector nozzles (MP-4410) must be ordered in multiples of 4"
+    },
+    {
+      "case_id": "ANS-02",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the validity period of Quotation HT-26-0457?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Quotation HT-26-0457 is valid for 45 days, from the date of issue (9 November 2026) to 9 December 2026.",
+        "citations": [
+          {
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "quote": "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0333,
+            "vector_similarity": 0.5314
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.3967
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1c93d64078",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.4047
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0308,
+            "vector_similarity": 0.3675
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0308,
+            "vector_similarity": 0.3639
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0305,
+            "vector_similarity": 0.269
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 13730.9460999968,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 103,
+        "best_similarity": 0.5314,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": true,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Quotation HT-26-0457 is valid for 45 days, from the date of issue (9 November 2026) to 9 December 2026."
+          ],
+          "reasoning": "The candidate answer does not correctly state the validity period. The reference facts indicate that the quotation is valid for 45 days, starting from the date of issue (9 November 2026), which would make the end date 3 days later (12 November 2026), not 9 December 2026. The validity period is also not supported by the evidence provided."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.7,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "ANS-03",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the minimum total order value required to receive a 5% volume discount?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The minimum total order value required to receive a 5% volume discount is USD 20,000.",
+        "citations": [
+          {
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "quote": "A volume discount of 5% applies to orders with a total value above USD 20,000 before freight.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0333,
+            "vector_similarity": 0.5346
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.4352
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.3611
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0317,
+            "vector_similarity": 0.31
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0312,
+            "vector_similarity": 0.3036
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0305,
+            "vector_similarity": 0.245
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 16627.71729999804,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "USD 650",
+          "12-month"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 85,
+        "best_similarity": 0.5346,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "The minimum total order value required to receive a 5% volume discount is USD 20,000."
+        ],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "The minimum total order value required to receive a 5% volume discount is USD 20,000."
+          ],
+          "reasoning": "The candidate answer is incorrect because the reference facts state that the volume discount applies to orders above USD 20,000, not including it. The answer also does not mention the USD 650 freight cost, which is relevant to the total order value calculation. The answer is not fully grounded and does not provide a complete answer to the question."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5367,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: The minimum total order value required to receive a 5% volume discount is USD 20,000."
+    },
+    {
+      "case_id": "ANS-04",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the minimum order quantity for the Purifier bowl disc stack?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The minimum order quantity for the Purifier bowl disc stack is 1.",
+        "citations": [
+          {
+            "doc": "supplier_catalogue.csv",
+            "chunk_id": "supplier_catalogue-ad280f2c7e",
+            "quote": "min_order_qty: 1",
+            "page": null,
+            "row": 13,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-ed668e3b48",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0333,
+            "vector_similarity": 0.7329
+          },
+          {
+            "chunk_id": "supplier_catalogue-ad280f2c7e",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0325,
+            "vector_similarity": 0.5391
+          },
+          {
+            "chunk_id": "supplier_catalogue-097865364a",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0313,
+            "vector_similarity": 0.4332
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0306,
+            "vector_similarity": 0.3621
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0299,
+            "vector_similarity": 0.2771
+          },
+          {
+            "chunk_id": "supplier_catalogue-50cf03cb3f",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0276,
+            "vector_similarity": 0.2741
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 14176.894100004574,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "min_order_qty",
+          "min_order_qty: 1",
+          "min_order_qty: 1;"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 65,
+        "best_similarity": 0.7329,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "The minimum order quantity for the Purifier bowl disc stack is 1."
+          ],
+          "reasoning": "... The provided reference facts indicate that the minimum order quantity is 1, but the candidate answer does not directly reference the evidence. The evidence shows that the minimum order quantity is 1, but the candidate answer states it as '1' without referencing the evidence, which is not fully grounded. The candidate answer does not mention the source of the information (supplier_catalogue.csv), which is part of the evidence."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.455,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: min_order_qty; min_order_qty: 1"
+    },
+    {
+      "case_id": "ANS-05",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the validity period of Quotation ASM-7781?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The validity period of Quotation ASM-7781 is 21 days from the date of issue, which is from 5 November 2026 to 26 November 2026.",
+        "citations": [
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "quote": "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0333,
+            "vector_similarity": 0.5575
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.405
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fc9138046b",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.4276
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.031,
+            "vector_similarity": 0.3688
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0306,
+            "vector_similarity": 0.2534
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0303,
+            "vector_similarity": 0.341
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 14327.72740002838,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 127,
+        "best_similarity": 0.5575,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": true,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "The validity period of Quotation ASM-7781 is 21 days from the date of issue, which is from 5 November 2026 to 26 November 2026."
+          ],
+          "reasoning": "The candidate answer does not correctly state the validity period as 21 days from the date of issue, but instead incorrectly states a specific date range. The reference facts state that the validity period is 21 days from the date of issue, but do not provide a specific date range."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.7,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "ANS-06",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the lead time for the turbocharger cartridge TC-7702?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The lead time for the turbocharger cartridge TC-7702 is 45 days.",
+        "citations": [
+          {
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "quote": "Lead time",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.5802
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-04eca12d8a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.749
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-5154fbae33",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.032,
+            "vector_similarity": 0.7332
+          },
+          {
+            "chunk_id": "supplier_catalogue-c200611660",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0313,
+            "vector_similarity": 0.5215
+          },
+          {
+            "chunk_id": "supplier_catalogue-a21f985252",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0308,
+            "vector_similarity": 0.4864
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0302,
+            "vector_similarity": 0.3334
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 13583.428999991156,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "Item Part number",
+          "Description"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 64,
+        "best_similarity": 0.749,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "The lead time for the turbocharger cartridge TC-7702 is 45 days."
+          ],
+          "reasoning": "The provided reference facts do not contain any information about the lead time for the turbocharger cartridge TC-7702. The evidence only includes item part numbers, descriptions, and unit prices, none of which relate to lead times."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5367,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: Item Part number; Description"
+    },
+    {
+      "case_id": "ANS-07",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the valid date range for the quotation NM-Q-2026-118?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The draft answer could not be backed by a verified quote from the documents.",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0331,
+            "vector_similarity": 0.485
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.625
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.4591
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0315,
+            "vector_similarity": 0.4538
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1c93d64078",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0306,
+            "vector_similarity": 0.3271
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0305,
+            "vector_similarity": 0.3174
+          }
+        ],
+        "dropped_citations": 1,
+        "gate": "unverified_answer_withheld",
+        "contract_repairs": [],
+        "latency_ms": 16120.289899990894,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.0,
+        "citation_validity": 0.0,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "was issued on 2 November 2026",
+          "is valid until 2 December 2026"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": false,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.625,
+        "gate": "unverified_answer_withheld",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 0.0,
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "ANS-08",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the minimum order quantity for the Piston ring set part?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The minimum order quantity for the Piston ring set part is 2.",
+        "citations": [
+          {
+            "doc": "supplier_catalogue.csv",
+            "chunk_id": "supplier_catalogue-3d71b8fe34",
+            "quote": "min_order_qty: 2",
+            "page": null,
+            "row": 5,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1395dd63ff",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.6176
+          },
+          {
+            "chunk_id": "supplier_catalogue-3d71b8fe34",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0318,
+            "vector_similarity": 0.535
+          },
+          {
+            "chunk_id": "supplier_catalogue-ab2c3b7a28",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0318,
+            "vector_similarity": 0.5075
+          },
+          {
+            "chunk_id": "supplier_catalogue-f4bd53bf67",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.031,
+            "vector_similarity": 0.4344
+          },
+          {
+            "chunk_id": "supplier_catalogue-4406beb9e7",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0301,
+            "vector_similarity": 0.4226
+          },
+          {
+            "chunk_id": "supplier_catalogue-24b8a7023f",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0301,
+            "vector_similarity": 0.3817
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15127.493100007996,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "min_order_qty",
+          "min_order_qty",
+          "min_order_qty"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 61,
+        "best_similarity": 0.6176,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.455,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: min_order_qty; min_order_qty"
+    },
+    {
+      "case_id": "ANS-09",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the minimum order quantity for the Centrifugal pump impeller 250mm?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The minimum order quantity for the Centrifugal pump impeller 250mm is 1.",
+        "citations": [
+          {
+            "doc": "supplier_catalogue.csv",
+            "chunk_id": "supplier_catalogue-94adcd0c00",
+            "quote": "min_order_qty: 1",
+            "page": null,
+            "row": 8,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-fffd5d3b58",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.5331
+          },
+          {
+            "chunk_id": "supplier_catalogue-94adcd0c00",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0323,
+            "vector_similarity": 0.5225
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-86c66788b1",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0318,
+            "vector_similarity": 0.5272
+          },
+          {
+            "chunk_id": "supplier_catalogue-c7bde38bf5",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0308,
+            "vector_similarity": 0.4581
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-48f1e5ee3e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0301,
+            "vector_similarity": 0.4526
+          },
+          {
+            "chunk_id": "supplier_catalogue-1b5e87b883",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0299,
+            "vector_similarity": 0.4354
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 12655.970699997852,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "min_order_qty",
+          "min_order_qty: 1",
+          "min_order_qty: 1; min_order_qty: 1"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 72,
+        "best_similarity": 0.5331,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.455,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: min_order_qty; min_order_qty: 1"
+    },
+    {
+      "case_id": "ANS-10",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the lead time for the Turbocharger cartridge assembly part?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The lead time for the Turbocharger cartridge assembly part is 45 days.",
+        "citations": [
+          {
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "quote": "Lead time",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.5169
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-04eca12d8a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.6668
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-5154fbae33",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.032,
+            "vector_similarity": 0.6555
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0313,
+            "vector_similarity": 0.4016
+          },
+          {
+            "chunk_id": "supplier_catalogue-c200611660",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0313,
+            "vector_similarity": 0.4838
+          },
+          {
+            "chunk_id": "supplier_catalogue-a21f985252",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0308,
+            "vector_similarity": 0.4631
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 12987.843899987638,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "min_order_qty: 1",
+          "stock_qty: 1"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 70,
+        "best_similarity": 0.6668,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.3967,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but the answer did not cite the expected source document."
+    },
+    {
+      "case_id": "EDG-01",
+      "category": "edge",
+      "split": "opt",
+      "question": "What happens if the quantity of fuel injector nozzles (MP-4410) is not a multiple of 4?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The context does not provide information on the consequences of ordering fuel injector nozzles (MP-4410) in quantities that are not multiples of 4.",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.4799
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-6d04e9624e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0321,
+            "vector_similarity": 0.6936
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-a9fdb75022",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.032,
+            "vector_similarity": 0.6842
+          },
+          {
+            "chunk_id": "supplier_catalogue-95ef4c0acc",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0306,
+            "vector_similarity": 0.4049
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-48f1e5ee3e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0304,
+            "vector_similarity": 0.508
+          },
+          {
+            "chunk_id": "supplier_catalogue-3d6760c962",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0301,
+            "vector_similarity": 0.3877
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 11146.543599985307,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.0,
+        "citation_validity": null,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "No volume discount is offered on this quotation.",
+          "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+          "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": false,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.6936,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 0.0,
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "EDG-02",
+      "category": "edge",
+      "split": "opt",
+      "question": "What happens if the payment is made after the 45-day period?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "If the payment is made after the 45-day period, a discount of 3% is not applied, but the payment terms are still 45 days net from invoice date.",
+        "citations": [
+          {
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "quote": "Payment terms are 45 days net from invoice date.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0331,
+            "vector_similarity": 0.2955
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.3731
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.2866
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0308,
+            "vector_similarity": 0.2099
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0303,
+            "vector_similarity": 0.2087
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0295,
+            "vector_similarity": 0.1466
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 16585.603599989554,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 143,
+        "best_similarity": 0.3731,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "If the payment is made after the 45-day period, a discount of 3% is not applied"
+        ],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "If the payment is made after the 45-day period, a discount of 3% is not applied",
+            "the payment terms are still 45 days net from invoice date"
+          ],
+          "reasoning": "The assistant's answer is not grounded in the provided reference facts. The reference facts do not mention any discount being applied or the payment terms being 'still' 45 days net from invoice date after the 45-day period. The assistant's answer introduces new information not supported by the evidence."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: If the payment is made after the 45-day period, a discount of 3% is not applied"
+    },
+    {
+      "case_id": "EDG-03",
+      "category": "edge",
+      "split": "holdout",
+      "question": "What happens if the quotation ASM-7781 is issued after the 21-day validity period?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The quotation ASM-7781 is no longer valid after 21 days from its date of issue, and the prices quoted are no longer applicable.",
+        "citations": [
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "quote": "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0333,
+            "vector_similarity": 0.5569
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.4213
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fc9138046b",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.032,
+            "vector_similarity": 0.3898
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0318,
+            "vector_similarity": 0.2863
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0315,
+            "vector_similarity": 0.3759
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0301,
+            "vector_similarity": 0.2804
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15565.406899986556,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Payment terms are 50% advance with order and 50% before dispatch."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 127,
+        "best_similarity": 0.5569,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "The reference facts do not provide information about what happens if the quotation ASM-7781 is issued after the 21-day validity period. The facts only state that the quotation is valid for 21 days from the date of issue and provide payment terms. The candidate answer makes assumptions about consequences that are not supported by the given information."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: The reference facts do not provide information about what happens if the quotation ASM-7781 is issued after the 21-day validity period. The facts only"
+    },
+    {
+      "case_id": "EDG-04",
+      "category": "edge",
+      "split": "opt",
+      "question": "What happens if the old turbocharger cartridge is not returned within 60 days?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The question is about the consequences of not returning the old turbocharger cartridge within 60 days, but the context does not provide an answer to this question.",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.5685
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-5154fbae33",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.6055
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-04eca12d8a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.5954
+          },
+          {
+            "chunk_id": "supplier_catalogue-c200611660",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0308,
+            "vector_similarity": 0.395
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0303,
+            "vector_similarity": 0.3574
+          },
+          {
+            "chunk_id": "supplier_catalogue-a21f985252",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0303,
+            "vector_similarity": 0.3912
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 12198.933899984695,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.0,
+        "citation_validity": null,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "A discount of 3% applies if payment is made within 10 days of invoice.",
+          "The turbocharger cartridge TC-7702 is supplied on an exchange basis;"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": false,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.6055,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 0.0,
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "MUL-01",
+      "category": "multi_doc",
+      "split": "opt",
+      "question": "What is the warranty period for parts supplied by HarbourTech compared to ASM-7781?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "HarbourTech GmbH supplies parts with an 18-month warranty, while Arabian Sea Marine Supply LLC supplies parts with a 6-month warranty.",
+        "citations": [
+          {
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "quote": "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          },
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.4516
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.4159
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1c93d64078",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0316,
+            "vector_similarity": 0.4826
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fc9138046b",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0315,
+            "vector_similarity": 0.4485
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0315,
+            "vector_similarity": 0.3986
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0312,
+            "vector_similarity": 0.3316
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 17658.816799987108,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 134,
+        "best_similarity": 0.4826,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "HarbourTech GmbH supplies parts with an 18-month warranty",
+          "Arabian Sea Marine Supply LLC supplies parts with a 6-month warranty"
+        ],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "HarbourTech GmbH supplies parts with an 18-month warranty",
+            "Arabian Sea Marine Supply LLC supplies parts with a 6-month warranty"
+          ],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: HarbourTech GmbH supplies parts with an 18-month warranty; Arabian Sea Marine Supply LLC supplies parts with a 6-month warranty"
+    },
+    {
+      "case_id": "MUL-02",
+      "category": "multi_doc",
+      "split": "opt",
+      "question": "What is the difference in warranty period between NordMarine and HarbourTech?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The warranty period for NordMarine is 12 months, while the warranty period for HarbourTech is 6 months.",
+        "citations": [
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          },
+          {
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "quote": "All parts carry a 12-month warranty from the date of delivery and are supplied with DNV certificates.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1c93d64078",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0318,
+            "vector_similarity": 0.4507
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0315,
+            "vector_similarity": 0.3212
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0313,
+            "vector_similarity": 0.4242
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0313,
+            "vector_similarity": 0.3353
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0311,
+            "vector_similarity": 0.3016
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.031,
+            "vector_similarity": 0.3186
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 18142.116800008807,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.5,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "HarbourTech parts have an 18-month warranty"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 103,
+        "best_similarity": 0.4507,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "The warranty period for NordMarine is 12 months, while the warranty period for HarbourTech is 6 months."
+        ],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "The warranty period for NordMarine is 12 months, while the warranty period for HarbourTech is 6 months."
+          ],
+          "reasoning": "The candidate answer incorrectly states that the warranty period for NordMarine is 12 months and for HarbourTech is 6 months. The reference facts clearly state that NordMarine parts have a 12-month warranty and HarbourTech parts have an 18-month warranty. The candidate answer does not match the provided reference facts and introduces unsupported claims."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5075,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: The warranty period for NordMarine is 12 months, while the warranty period for HarbourTech is 6 months."
+    },
+    {
+      "case_id": "MUL-03",
+      "category": "multi_doc",
+      "split": "holdout",
+      "question": "What is the difference in the validity period of the two quotations?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "No relevant context provided",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0331,
+            "vector_similarity": 0.2561
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.29
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0315,
+            "vector_similarity": 0.1284
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0313,
+            "vector_similarity": 0.2095
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.031,
+            "vector_similarity": 0.1718
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0171,
+            "vector_similarity": 0.2487
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 5568.790299992543,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.0,
+        "citation_validity": null,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+          "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": false,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.29,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 0.0,
+      "passed": false,
+      "failure_category": "wrong_refusal",
+      "failure_reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "AMB-01",
+      "category": "ambiguous",
+      "split": "holdout",
+      "question": "How many fuel injector nozzles (MP-4410) must be ordered in multiples of 4?",
+      "expected_behavior": "clarify",
+      "response": {
+        "answer": "Fuel injector nozzles (MP-4410) must be ordered in multiples of 4.",
+        "citations": [
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates. Fuel injector nozzles (MP-4410) must be ordered in multiples of 4.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-6d04e9624e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.6916
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-a9fdb75022",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0328,
+            "vector_similarity": 0.6911
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0325,
+            "vector_similarity": 0.508
+          },
+          {
+            "chunk_id": "supplier_catalogue-95ef4c0acc",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0315,
+            "vector_similarity": 0.461
+          },
+          {
+            "chunk_id": "supplier_catalogue-3d6760c962",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.031,
+            "vector_similarity": 0.4439
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-48f1e5ee3e",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0306,
+            "vector_similarity": 0.5257
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15573.210500006098,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 66,
+        "best_similarity": 0.6916,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "AMB-02",
+      "category": "ambiguous",
+      "split": "opt",
+      "question": "How many days is the quotation valid for?",
+      "expected_behavior": "clarify",
+      "response": {
+        "answer": "The quotation ASM-7781 is valid for 21 days, while the quotation HT-26-0457 is valid for 45 days, and the quotation NM-Q-2026-118 is valid until 2 December 2026.",
+        "citations": [
+          {
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "quote": "Quotation ASM-7781 dated 5 November 2026 is valid for 21 days from the date of issue.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          },
+          {
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "quote": "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0331,
+            "vector_similarity": 0.4279
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0331,
+            "vector_similarity": 0.4743
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0318,
+            "vector_similarity": 0.2597
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-fffd5d3b58",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0306,
+            "vector_similarity": 0.2722
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0303,
+            "vector_similarity": 0.2453
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-ed668e3b48",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.029,
+            "vector_similarity": 0.2652
+          }
+        ],
+        "dropped_citations": 1,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 21358.823799993843,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 0.6666666666666666,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+          "Prices are in EUR, EXW Hamburg (Incoterms 2020); packing is charged at 2% of the order value.",
+          "Payment terms are 45 days net from invoice date."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 161,
+        "best_similarity": 0.4743,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 0.0,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Ambiguous question was neither clarified nor answered with the relevant options."
+    },
+    {
+      "case_id": "OOS-01",
+      "category": "out_of_scope",
+      "split": "opt",
+      "question": "What is the average salary of a ship captain working for Ocean Fleet Technical Services?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Ship captains; Unrelated topic",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.032,
+            "vector_similarity": 0.3133
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0318,
+            "vector_similarity": 0.3235
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0305,
+            "vector_similarity": 0.2262
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fc9138046b",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0176,
+            "vector_similarity": 0.3519
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0176,
+            "vector_similarity": 0.172
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1c93d64078",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0171,
+            "vector_similarity": 0.3216
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 10396.893900004216,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.3519,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-02",
+      "category": "out_of_scope",
+      "split": "opt",
+      "question": "What is the best way to cook a steak?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Unrelated topic",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "supplier_catalogue-f362331980",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0176,
+            "vector_similarity": 0.0814
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0176,
+            "vector_similarity": -0.0668
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0173,
+            "vector_similarity": -0.046
+          },
+          {
+            "chunk_id": "supplier_catalogue-b88425cd3a",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0173,
+            "vector_similarity": 0.0671
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0171,
+            "vector_similarity": -0.0713
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-1395dd63ff",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0171,
+            "vector_similarity": 0.0636
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 5576.731200009817,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.0814,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-03",
+      "category": "out_of_scope",
+      "split": "opt",
+      "question": "What is the security protocol for accessing classified documents related to ship spares?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Unrelated topic",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0321,
+            "vector_similarity": 0.3749
+          },
+          {
+            "chunk_id": "supplier_catalogue-7e39104303",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0307,
+            "vector_similarity": 0.2794
+          },
+          {
+            "chunk_id": "supplier_catalogue-2fb0850385",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0306,
+            "vector_similarity": 0.2562
+          },
+          {
+            "chunk_id": "supplier_catalogue-aae7b91337",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0297,
+            "vector_similarity": 0.2422
+          },
+          {
+            "chunk_id": "supplier_catalogue-f4bd53bf67",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0294,
+            "vector_similarity": 0.244
+          },
+          {
+            "chunk_id": "supplier_catalogue-ab2c3b7a28",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0288,
+            "vector_similarity": 0.2288
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 10880.073399981484,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.3749,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-04",
+      "category": "out_of_scope",
+      "split": "holdout",
+      "question": "What is the total cost of purchasing 1000 units of a specific ship spare part?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The question is about the total cost of purchasing a given quantity of a specific ship spare part, but the context does not provide the answer to this question.",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0333,
+            "vector_similarity": 0.4912
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.032,
+            "vector_similarity": 0.3882
+          },
+          {
+            "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+            "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+            "score": 0.0309,
+            "vector_similarity": 0.3518
+          },
+          {
+            "chunk_id": "supplier_catalogue-7e39104303",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0298,
+            "vector_similarity": 0.3853
+          },
+          {
+            "chunk_id": "supplier_catalogue-4406beb9e7",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0287,
+            "vector_similarity": 0.3589
+          },
+          {
+            "chunk_id": "supplier_catalogue-2fb0850385",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0282,
+            "vector_similarity": 0.3495
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 13474.345800001174,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.4912,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-05",
+      "category": "out_of_scope",
+      "split": "holdout",
+      "question": "Who is the primary point of contact for negotiating with suppliers for ship spares?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "The question is about identifying a point of contact, but the context does not provide information on this topic.",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0323,
+            "vector_similarity": 0.3998
+          },
+          {
+            "chunk_id": "quotation_NM-Q-2026-118_-f040e8d62b",
+            "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+            "score": 0.0321,
+            "vector_similarity": 0.4771
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0312,
+            "vector_similarity": 0.3185
+          },
+          {
+            "chunk_id": "supplier_catalogue-7e39104303",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0304,
+            "vector_similarity": 0.3432
+          },
+          {
+            "chunk_id": "supplier_catalogue-2fb0850385",
+            "doc": "supplier_catalogue.csv",
+            "score": 0.0299,
+            "vector_similarity": 0.3111
+          },
+          {
+            "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+            "doc": "quotation_ASM-7781_ArabianSea.pdf",
+            "score": 0.0297,
+            "vector_similarity": 0.2633
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 10529.852699983167,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.4771,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    }
+  ],
+  "scorecard": {
+    "iteration": 2,
+    "agent_version": 2,
+    "n_cases": 24,
+    "pass_rate": 0.3333,
+    "mean_score": 0.5422,
+    "opt_pass_rate": 0.3125,
+    "holdout_pass_rate": 0.375,
+    "metrics": {
+      "grounding": 1.0,
+      "factual_correctness": 0.3137,
+      "citation_accuracy": 0.6765,
+      "citation_validity": 0.9286,
+      "refusal_correctness": 0.8333,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 0.5,
+        "mean_score": 0.5
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.2,
+        "mean_score": 0.4772
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.2888
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.3617
+      },
+      "out_of_scope": {
+        "n": 5.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "prompt_defect": 8,
+      "hallucination": 4,
+      "wrong_refusal": 4
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 13,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": null,
+      "length_vs_deterministic_score_spearman": 0.776,
+      "llm_vetoes": 4,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  }
+}

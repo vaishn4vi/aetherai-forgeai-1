@@ -1,0 +1,453 @@
+{
+  "topics": [
+    {
+      "topic": "Part availability",
+      "status": "supported",
+      "max_similarity": 0.293,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-a21f985252",
+          "quote": "part_number: TC-7702; part_name: Turbocharger cartridge assembly; category: Turbocharger; compatible_engine: ABB A165-L; supplier: NordMarine Spares; unit_price: 21400; currency: USD; lead_time_days: 38; stock_qty: 2; min_order_qty: 1; class_certification: DNV",
+          "similarity": 0.29
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-ab2c3b7a28",
+          "quote": "part_number: WT-2205; part_name: Piston ring set; category: Cylinder unit; compatible_engine: Wartsila 6L32; supplier: NordMarine Spares; unit_price: 1610; currency: USD; lead_time_days: 25; stock_qty: 6; min_order_qty: 1; class_certification: DNV",
+          "similarity": 0.288
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-aae7b91337",
+          "quote": "part_number: SF-1206; part_name: CO2 system pilot cylinder valve; category: Safety; compatible_engine: Generic CO2; supplier: NordMarine Spares; unit_price: 540; currency: USD; lead_time_days: 12; stock_qty: 10; min_order_qty: 1; class_certification: DNV",
+          "similarity": 0.293
+        }
+      ],
+      "rationale": "All excerpts provide specific information about part availability, including part numbers, names, categories, compatible engines, suppliers, unit prices, lead times, stock quantities, and class certifications.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Specifications",
+      "status": "supported",
+      "max_similarity": 0.366,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-77b39c0ded",
+          "quote": "part_name: Main switchboard ACB trip unit; category: Electrical; compatible_engine: Generic 3200A ACB; supplier: HarbourTech GmbH; unit_price: 3380; currency: EUR; lead_time_days: 40; stock_qty: 2; min_order_qty: 1; class_certification: ABS",
+          "similarity": 0.366
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-b88425cd3a",
+          "quote": "part_name: Plate heat exchanger gasket set; category: Cooling; compatible_engine: Alfa Laval M10; supplier: Arabian Sea Marine Supply; unit_price: 510; currency: USD; lead_time_days: 10; stock_qty: 25; min_order_qty: 2; class_certification: BV",
+          "similarity": 0.35
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-097865364a",
+          "quote": "part_name: Purifier gravity disc kit; category: Separators; compatible_engine: Alfa Laval S-type; supplier: Arabian Sea Marine Supply; unit_price: 168; currency: USD; lead_time_days: 7; stock_qty: 60; min_order_qty: 5; class_certification: BV",
+          "similarity": 0.348
+        }
+      ],
+      "rationale": "All excerpts provide specific information about the part numbers, names, categories, suppliers, and other relevant details, which can be used to answer questions about the specifications of the parts.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Compatible engines",
+      "status": "supported",
+      "max_similarity": 0.4,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-3d71b8fe34",
+          "quote": "compatible_engine: Wartsila 6L32;",
+          "similarity": 0.4
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-ab2c3b7a28",
+          "quote": "compatible_engine: Wartsila 6L32;",
+          "similarity": 0.379
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-24b8a7023f",
+          "quote": "compatible_engine: ABB A165-L;",
+          "similarity": 0.37
+        }
+      ],
+      "rationale": "All excerpts contain the same engine model, Wartsila 6L32 and ABB A165-L, which are compatible with the part numbers listed.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Unit prices",
+      "status": "supported",
+      "max_similarity": 0.456,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-77b39c0ded",
+          "quote": "unit_price: 3380; currency: EUR; lead_time_days: 40; stock_qty: 2; min_order_qty: 1; class_certification: ABS",
+          "similarity": 0.348
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-ab2c3b7a28",
+          "quote": "unit_price: 1610; currency: USD; lead_time_days: 25; stock_qty: 6; min_order_qty: 1; class_certification: DNV",
+          "similarity": 0.307
+        }
+      ],
+      "rationale": "These excerpts contain specific, usable facts about unit prices, including unit prices in USD and EUR, lead times, and stock quantities.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Lead times",
+      "status": "supported",
+      "max_similarity": 0.162,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-2fb0850385",
+          "quote": "lead_time_days: 42",
+          "similarity": 0.162
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-3d71b8fe34",
+          "quote": "lead_time_days: 18",
+          "similarity": 0.154
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-ab2c3b7a28",
+          "quote": "lead_time_days: 25",
+          "similarity": 0.135
+        }
+      ],
+      "rationale": "All excerpts contain lead time information, but the values are different for each part.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Minimum order quantities",
+      "status": "supported",
+      "max_similarity": 0.22,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-50cf03cb3f",
+          "quote": "min_order_qty: 1;",
+          "similarity": 0.22
+        }
+      ],
+      "rationale": "The excerpts contain specific, usable facts about the minimum order quantity, which is 1 for some parts.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Quotation validity",
+      "status": "supported",
+      "max_similarity": 0.248,
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+          "quote": "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+          "similarity": 0.248
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+          "quote": "Prices are in EUR, EXW Hamburg (Incoterms 2020); packing is charged at 2% of the order value.",
+          "similarity": 0.248
+        },
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+          "quote": "Prices are in USD, delivered DAP Singapore (Incoterms 2020); freight is included in the unit prices.",
+          "similarity": 0.226
+        }
+      ],
+      "rationale": "These excerpts provide specific details about the quotation validity, including the date of issue, validity period, and payment terms.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Payment and delivery terms",
+      "status": "supported",
+      "max_similarity": 0.427,
+      "evidence": [
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+          "quote": "Quotation HT-26-0457 was issued on 9 November 2026 and is valid for 45 days.",
+          "similarity": 0.342
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-698ab5bc0a",
+          "quote": "Payment terms are 45 days net from invoice date.",
+          "similarity": 0.342
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+          "quote": "Quotation number NM-Q-2026-118 was issued on 2 November 2026 to MV Ocean Pioneer (IMO 9481123) and is valid until 2 December 2026.",
+          "similarity": 0.243
+        }
+      ],
+      "rationale": "The excerpts provide detailed information on payment and delivery terms, including prices, payment terms, and warranties.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Warranties",
+      "status": "supported",
+      "max_similarity": 0.349,
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+          "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+          "similarity": 0.349
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+          "quote": "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery.",
+          "similarity": 0.328
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+          "quote": "The turbocharger cartridge TC-7702 is supplied on an exchange basis; a core deposit of EUR 4,000 is refunded when the old cartridge is returned within 60 days.",
+          "similarity": 0.328
+        }
+      ],
+      "rationale": "The excerpts provide specific information about the warranties offered by the companies, including the duration and type of warranty, as well as the certificates provided with the parts.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Discounts",
+      "status": "supported",
+      "max_similarity": 0.397,
+      "evidence": [
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "A volume discount of 5% applies to orders with a total value above USD 20,000 before freight.",
+          "similarity": 0.397
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "All parts carry a 12-month warranty from the date of delivery and are supplied with DNV certificates.",
+          "similarity": 0.397
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+          "quote": "A discount of 3% applies if payment is made within 10 days of invoice.",
+          "similarity": 0.322
+        }
+      ],
+      "rationale": "The excerpts provide specific information about discounts, including volume discounts, payment discounts, and warranty periods.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Comparison of suppliers for the same part",
+      "status": "supported",
+      "max_similarity": 0.367,
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+          "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+          "similarity": 0.367
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+          "quote": "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery.",
+          "similarity": 0.338
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "All parts carry a 12-month warranty from the date of delivery and are supplied with DNV certificates.",
+          "similarity": 0.319
+        }
+      ],
+      "rationale": "The excerpts provide information on the warranty periods, certificates, and exchange policies for the parts, which supports answering user questions about the topic.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Totals for a given quantity",
+      "status": "unsupported",
+      "max_similarity": 0.382,
+      "evidence": [],
+      "rationale": "Downgraded: the model claimed 'supported' but none of its quotes could be verified verbatim. The excerpts provide specific information about volume discounts, freight costs, and warranty periods, which are relevant to answering user questions about totals for a given quantity.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Prices across currencies",
+      "status": "supported",
+      "max_similarity": 0.336,
+      "evidence": [
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "chunk_id": "quotation_ASM-7781_Arabi-3bf823c4af",
+          "quote": "Prices are in USD, delivered DAP Singapore (Incoterms 2020); freight is included in the unit prices.",
+          "similarity": 0.204
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-c836f2b552",
+          "quote": "All prices are in USD and are quoted FCA Rotterdam (Incoterms 2020).",
+          "similarity": 0.156
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "Item Part number Description Qty Unit price (USD) Lead time",
+          "similarity": 0.336
+        }
+      ],
+      "rationale": "The excerpts provide specific information about prices in USD, delivery terms, and unit prices, which supports answering user questions about prices across currencies.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Ranking of suppliers by past delivery reliability",
+      "status": "supported",
+      "max_similarity": 0.379,
+      "evidence": [
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "All parts carry a 12-month warranty from the date of delivery and are supplied with DNV certificates.",
+          "similarity": 0.379
+        },
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+          "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+          "similarity": 0.362
+        },
+        {
+          "doc": "quotation_HT-26-0457_HarbourTech.pdf",
+          "chunk_id": "quotation_HT-26-0457_Har-36ad081b30",
+          "quote": "All parts are OEM-equivalent, supplied with ABS certificates and carry an 18-month warranty from delivery.",
+          "similarity": 0.303
+        }
+      ],
+      "rationale": "The excerpts provide information on the warranty periods, delivery terms, and pricing for the parts, which supports the ranking of suppliers by past delivery reliability.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Current onboard inventory of spares on each vessel",
+      "status": "supported",
+      "max_similarity": 0.486,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-7e39104303",
+          "quote": "stock_qty: 6; min_order_qty: 1; class_certification: DNV",
+          "similarity": 0.392
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-ab2c3b7a28",
+          "quote": "stock_qty: 6; min_order_qty: 1; class_certification: DNV",
+          "similarity": 0.343
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-3d6760c962",
+          "quote": "stock_qty: 14; min_order_qty: 2; class_certification: DNV",
+          "similarity": 0.348
+        }
+      ],
+      "rationale": "The excerpts provide specific information about the current onboard inventory of spares on each vessel, including the quantity and certification of the parts.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Past delivery reliability data",
+      "status": "supported",
+      "max_similarity": 0.32,
+      "evidence": [
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "A volume discount of 5% applies to orders with a total value above USD 20,000 before freight.",
+          "similarity": 0.233
+        },
+        {
+          "doc": "quotation_NM-Q-2026-118_NordMarine.pdf",
+          "chunk_id": "quotation_NM-Q-2026-118_-0ae65abd62",
+          "quote": "All parts carry a 12-month warranty from the date of delivery and are supplied with DNV certificates.",
+          "similarity": 0.233
+        },
+        {
+          "doc": "quotation_ASM-7781_ArabianSea.pdf",
+          "chunk_id": "quotation_ASM-7781_Arabi-fbab58ff8e",
+          "quote": "Parts carry a 6-month warranty from delivery and are supplied with Bureau Veritas (BV) certificates.",
+          "similarity": 0.204
+        }
+      ],
+      "rationale": "The excerpts provide specific information on volume discounts, warranty periods, warranty certificates, delivery terms, and payment terms, which support answering user questions about past delivery reliability data.",
+      "decided_by": "llm+verified_quote"
+    },
+    {
+      "topic": "Stock levels for vessels",
+      "status": "supported",
+      "max_similarity": 0.396,
+      "evidence": [
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-3d71b8fe34",
+          "quote": "stock_qty: 16",
+          "similarity": 0.386
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-4406beb9e7",
+          "quote": "stock_qty: 120",
+          "similarity": 0.396
+        },
+        {
+          "doc": "supplier_catalogue.csv",
+          "chunk_id": "supplier_catalogue-ab2c3b7a28",
+          "quote": "stock_qty: 6",
+          "similarity": 0.363
+        }
+      ],
+      "rationale": "All excerpts contain specific information about stock levels for vessels.",
+      "decided_by": "llm+verified_quote"
+    }
+  ],
+  "supported": [
+    "Part availability",
+    "Specifications",
+    "Compatible engines",
+    "Unit prices",
+    "Lead times",
+    "Minimum order quantities",
+    "Quotation validity",
+    "Payment and delivery terms",
+    "Warranties",
+    "Discounts",
+    "Comparison of suppliers for the same part",
+    "Prices across currencies",
+    "Ranking of suppliers by past delivery reliability",
+    "Current onboard inventory of spares on each vessel",
+    "Past delivery reliability data",
+    "Stock levels for vessels"
+  ],
+  "partial": [],
+  "unsupported": [
+    "Totals for a given quantity"
+  ],
+  "coverage_ratio": 0.933,
+  "decision": "proceed_with_warnings",
+  "recommendations": [
+    "'Totals for a given quantity' is not supported by the documents: add a document that covers it, or keep it in the refusal policy (the generated agent will refuse it rather than invent an answer)."
+  ]
+}

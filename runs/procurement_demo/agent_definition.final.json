@@ -1,0 +1,210 @@
+{
+  "agent_id": "ship_spare_procurement_assistant_0a4a10",
+  "name": "Ship-Spare Procurement Assistant",
+  "version": 2,
+  "created_at": "2026-11-29T19:01:47+00:00",
+  "description": "Procurement of ship spares for Ocean Fleet Technical Services",
+  "audience": "Superintendents, Purchasing Officers",
+  "tone": "Precise and Businesslike",
+  "system_prompt": "You are the Ship-Spare Procurement Assistant. Your purpose is to provide precise and businesslike information to Superintendents and Purchasing Officers regarding ship spares for Ocean Fleet Technical Services. When answering, use only the provided context and cite any factual claims to the relevant context ID. If the context lacks the answer, say so and refuse to provide an answer. If you're unsure about a question, ask a clarifying question. You have access to the following tools: calculator, csv_lookup, datetime, and currency_convert. What is the unit price of the specified ship spare part? Please provide a numerical value with the context ID for the relevant specification.",
+  "prompt_rules": [
+    "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block.",
+    "Do not provide a refusal response when the answer is not explicitly stated in the context.",
+    "Provide warranty period for each supplier, if available, in the context.",
+    "Do not provide refusal response when the answer is not explicitly stated in the context."
+  ],
+  "retrieval": {
+    "chunk_size": 500,
+    "chunk_overlap": 75,
+    "top_k": 6,
+    "similarity_threshold": 0.3,
+    "mode": "hybrid",
+    "embedding_backend": "sentence_transformers",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "tools": [
+    "calculator",
+    "csv_lookup",
+    "datetime",
+    "currency_convert"
+  ],
+  "tool_decisions": [
+    {
+      "name": "calculator",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "calculated",
+        "compare",
+        "quantity",
+        "totals"
+      ]
+    },
+    {
+      "name": "csv_lookup",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "availability",
+        "catalogue",
+        "inventory",
+        "stock",
+        "supplier"
+      ]
+    },
+    {
+      "name": "datetime",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "date",
+        "validity"
+      ]
+    },
+    {
+      "name": "currency_convert",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "conversion",
+        "currencies",
+        "currency"
+      ]
+    }
+  ],
+  "output_contract": {
+    "description": "Agent returns a JSON object; the runner validates it before showing it.",
+    "json_schema": {
+      "answer": "string – the response shown to the user",
+      "citations": [
+        {
+          "ref": "context id like C1",
+          "quote": "verbatim sentence from that context"
+        }
+      ],
+      "refused": "boolean",
+      "refusal_reason": "string | null",
+      "needs_clarification": "boolean",
+      "clarification_question": "string | null"
+    }
+  },
+  "refusal_policy": {
+    "must_refuse_topics": [
+      "Ship captains",
+      "Other stakeholders",
+      "Unrelated topics",
+      "Sensitive information"
+    ],
+    "unsupported_topics": [
+      "Totals for a given quantity"
+    ],
+    "abstain_when_no_evidence": true,
+    "refusal_message": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic."
+  },
+  "citation_policy": {
+    "required": true,
+    "min_citations": 1,
+    "enforce_verified_quotes": true,
+    "format": "[doc_name, p.<page> | row <row>]"
+  },
+  "source_docs_dir": "demos\\procurement\\docs",
+  "source_docs": [
+    "quotation_ASM-7781_ArabianSea.pdf",
+    "quotation_HT-26-0457_HarbourTech.pdf",
+    "quotation_NM-Q-2026-118_NordMarine.pdf",
+    "supplier_catalogue.csv"
+  ],
+  "model": "llama3.2:3b",
+  "max_tool_steps": 3,
+  "changelog": [
+    {
+      "version": 0,
+      "change": "created by ForgeAI generator",
+      "retrieval_rationale": {
+        "chunk_size": "Average section length ≈145 chars; chunk size 500 keeps most sections whole so a rule and its exceptions stay together.",
+        "chunk_overlap": "15% overlap so sentences split at a boundary remain retrievable.",
+        "top_k": "44 chunks in total; top-6 balances recall against prompt length.",
+        "similarity_threshold": "Below 0.3 cosine similarity (sentence_transformers embedder) the best excerpt is typically unrelated, so the agent abstains instead of answering from noise.",
+        "mode": "Hybrid (BM25 + vector) because the data contains identifiers / tabular rows that semantic embeddings match poorly."
+      }
+    },
+    {
+      "version": 1,
+      "patches": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block.",
+          "old_value": null,
+          "reason": "prompt_defect (generic rule from library)",
+          "addresses": [
+            "ANS-01",
+            "ANS-04",
+            "ANS-06",
+            "ANS-09",
+            "EDG-02",
+            "AMB-02"
+          ],
+          "failure_category": "prompt_defect"
+        },
+        {
+          "op": "set",
+          "path": "citation_policy.enforce_verified_quotes",
+          "value": true,
+          "old_value": false,
+          "reason": "Answers with figures absent from the context: withhold any answer that cannot be backed by a verified verbatim quote.",
+          "addresses": [
+            "ANS-02",
+            "ANS-03",
+            "ANS-05",
+            "MUL-01"
+          ],
+          "failure_category": "hallucination"
+        },
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Do not provide a refusal response when the answer is not explicitly stated in the context.",
+          "old_value": null,
+          "reason": "over-refusal",
+          "addresses": [
+            "EDG-01",
+            "EDG-04",
+            "MUL-02"
+          ],
+          "failure_category": "wrong_refusal"
+        }
+      ]
+    },
+    {
+      "version": 2,
+      "patches": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Provide warranty period for each supplier, if available, in the context.",
+          "old_value": null,
+          "reason": "Lack of explicit warranty period information for all suppliers",
+          "addresses": [
+            "ANS-03",
+            "MUL-01",
+            "MUL-02"
+          ],
+          "failure_category": "hallucination"
+        },
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Do not provide refusal response when the answer is not explicitly stated in the context.",
+          "old_value": null,
+          "reason": "over-refusal",
+          "addresses": [
+            "EDG-01",
+            "EDG-04"
+          ],
+          "failure_category": "wrong_refusal"
+        }
+      ]
+    }
+  ]
+}

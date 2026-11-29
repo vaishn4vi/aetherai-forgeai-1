@@ -1,0 +1,40 @@
+{
+  "run_id": "hr_policy_demo",
+  "docs_dir": "demos\\hr_policy\\docs",
+  "started": 1795976459.494476,
+  "settings": {
+    "llm_provider": "ollama",
+    "ollama_base_url": "http://localhost:11434",
+    "openai_base_url": "https://api.groq.com/openai/v1",
+    "gen_model": "llama3.2:3b",
+    "judge_model": "qwen2.5:3b",
+    "temperature": "0.0",
+    "llm_timeout_s": "600.0",
+    "ollama_num_ctx": "6144",
+    "ollama_keep_alive": "30m",
+    "llm_max_retries": "2",
+    "llm_cache_dir": "C:\\Users\\Pranav\\Downloads\\aetherai\\.cache\\llm",
+    "embedding_backend": "sentence_transformers",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "index_dir": "C:\\Users\\Pranav\\Downloads\\aetherai\\.cache\\indexes",
+    "runs_dir": "C:\\Users\\Pranav\\Downloads\\aetherai\\runs",
+    "max_questions": "5",
+    "max_iterations": "3",
+    "min_eval_cases": "20",
+    "acceptance_pass_rate": "0.85",
+    "holdout_fraction": "0.3",
+    "judge_swap_check": "False",
+    "use_llm_judge": "True",
+    "random_seed": "7"
+  },
+  "python": "3.14.6",
+  "finished": 1795978282.8975713,
+  "duration_s": 1823.4,
+  "llm_stats": {
+    "calls": 153,
+    "cache_hits": 31,
+    "failures": 0,
+    "fallbacks": 0,
+    "latency_ms": 1840319.4840998622
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "iteration": 2,
+  "previous_score": 0.6955,
+  "previous_opt_pass_rate": 0.375,
+  "failed_cases": [
+    "ANS-01",
+    "ANS-04",
+    "ANS-07",
+    "ANS-09",
+    "ANS-10",
+    "EDG-01",
+    "EDG-02",
+    "EDG-04",
+    "MUL-01",
+    "MUL-03"
+  ],
+  "failure_categories": {
+    "hallucination": 3,
+    "prompt_defect": 11
+  },
+  "root_causes": [
+    "prompt_defect ×7: prompt_defect (generic rule from library)"
+  ],
+  "changes": [
+    {
+      "op": "append_rule",
+      "path": "prompt_rules",
+      "value": "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block.",
+      "old_value": null,
+      "reason": "prompt_defect (generic rule from library)",
+      "addresses": [
+        "ANS-04",
+        "ANS-07",
+        "ANS-10",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-03"
+      ],
+      "failure_category": "prompt_defect"
+    }
+  ],
+  "rejected_changes": [
+    {
+      "rule": "Please provide the reference fact that supports your answer.",
+      "reason": "empty or already tried"
+    }
+  ],
+  "new_score": 0.6955,
+  "new_opt_pass_rate": 0.375,
+  "new_holdout_pass_rate": 0.4286,
+  "remaining_failures": [
+    "ANS-01",
+    "ANS-02",
+    "ANS-03",
+    "ANS-04",
+    "ANS-07",
+    "ANS-09",
+    "ANS-10",
+    "EDG-01",
+    "EDG-02",
+    "EDG-03",
+    "EDG-04",
+    "MUL-01",
+    "MUL-02",
+    "MUL-03"
+  ],
+  "accepted": false,
+  "decision": "rolled back: no improvement on the optimisation set"
+}

@@ -1,0 +1,34 @@
+{
+  "history": [
+    {
+      "stage": "awaiting_answers",
+      "at": "2026-11-29T18:20:59+00:00",
+      "n_questions": 1
+    },
+    {
+      "stage": "grounded",
+      "at": "2026-11-29T18:25:03+00:00",
+      "decision": "proceed"
+    },
+    {
+      "stage": "evaluating",
+      "at": "2026-11-29T18:30:21+00:00",
+      "n_cases": 23
+    },
+    {
+      "stage": "complete",
+      "at": "2026-11-29T18:51:22+00:00",
+      "final_pass_rate": 0.3913,
+      "holdout_pass_rate": 0.4286,
+      "iterations": 3
+    }
+  ],
+  "stage": "complete",
+  "updated": "2026-11-29T18:51:22+00:00",
+  "n_questions": 1,
+  "decision": "proceed",
+  "n_cases": 23,
+  "final_pass_rate": 0.3913,
+  "holdout_pass_rate": 0.4286,
+  "iterations": 3
+}

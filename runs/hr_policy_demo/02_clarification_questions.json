@@ -1,0 +1,18 @@
+{
+  "understood_intent": "an internal HR policy assistant for Meridian Analytics employees in India",
+  "gaps": [
+    "intended audience beyond employees",
+    "tone and language for the assistant",
+    "what must be refused (e.g. legal advice, personal data discussions)",
+    "required calculations or lookups (e.g. payroll, salary revisions, travel expense reimbursement)",
+    "escalation contacts"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Who is the intended audience beyond employees (e.g. managers, HR personnel)?",
+      "why": "To ensure the assistant is tailored to the specific needs of the organization",
+      "default_assumption": "managers and HR personnel"
+    }
+  ]
+}

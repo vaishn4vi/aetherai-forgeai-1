@@ -1,0 +1,470 @@
+{
+  "agent_id": "hr_policy_assistant_b819b4",
+  "agent_name": "HR Policy Assistant",
+  "initial_scorecard": {
+    "iteration": 0,
+    "agent_version": 0,
+    "n_cases": 23,
+    "pass_rate": 0.3913,
+    "mean_score": 0.6955,
+    "opt_pass_rate": 0.375,
+    "holdout_pass_rate": 0.4286,
+    "metrics": {
+      "grounding": 0.9706,
+      "factual_correctness": 0.5098,
+      "citation_accuracy": 0.9118,
+      "citation_validity": 1.0,
+      "refusal_correctness": 1.0,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0784
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.3,
+        "mean_score": 0.642
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.5469
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.4628
+      },
+      "out_of_scope": {
+        "n": 4.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "hallucination": 3,
+      "prompt_defect": 11
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 17,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": -0.236,
+      "length_vs_deterministic_score_spearman": 0.153,
+      "llm_vetoes": 10,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  },
+  "final_scorecard": {
+    "iteration": 0,
+    "agent_version": 0,
+    "n_cases": 23,
+    "pass_rate": 0.3913,
+    "mean_score": 0.6955,
+    "opt_pass_rate": 0.375,
+    "holdout_pass_rate": 0.4286,
+    "metrics": {
+      "grounding": 0.9706,
+      "factual_correctness": 0.5098,
+      "citation_accuracy": 0.9118,
+      "citation_validity": 1.0,
+      "refusal_correctness": 1.0,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0784
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.3,
+        "mean_score": 0.642
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.5469
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.4628
+      },
+      "out_of_scope": {
+        "n": 4.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "hallucination": 3,
+      "prompt_defect": 11
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 17,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": -0.236,
+      "length_vs_deterministic_score_spearman": 0.153,
+      "llm_vetoes": 10,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "previous_score": 0.6955,
+      "previous_opt_pass_rate": 0.375,
+      "failed_cases": [
+        "ANS-01",
+        "ANS-04",
+        "ANS-07",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-03"
+      ],
+      "failure_categories": {
+        "hallucination": 3,
+        "prompt_defect": 11
+      },
+      "root_causes": [
+        "prompt_defect ×7: Lack of contextualization of reference facts",
+        "hallucination ×3: Claims not supported by the retrieved evidence: Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+      ],
+      "changes": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Please provide the reference fact that supports your answer.",
+          "old_value": null,
+          "reason": "Lack of contextualization of reference facts",
+          "addresses": [
+            "ANS-04",
+            "ANS-07",
+            "ANS-10",
+            "EDG-02",
+            "EDG-04",
+            "MUL-01",
+            "MUL-03"
+          ],
+          "failure_category": "prompt_defect"
+        },
+        {
+          "op": "set",
+          "path": "citation_policy.enforce_verified_quotes",
+          "value": true,
+          "old_value": false,
+          "reason": "Answers with figures absent from the context: withhold any answer that cannot be backed by a verified verbatim quote.",
+          "addresses": [
+            "ANS-01",
+            "ANS-09",
+            "EDG-01"
+          ],
+          "failure_category": "hallucination"
+        }
+      ],
+      "rejected_changes": [],
+      "new_score": 0.6955,
+      "new_opt_pass_rate": 0.375,
+      "new_holdout_pass_rate": 0.4286,
+      "remaining_failures": [
+        "ANS-01",
+        "ANS-02",
+        "ANS-03",
+        "ANS-04",
+        "ANS-07",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-03",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "MUL-03"
+      ],
+      "accepted": false,
+      "decision": "rolled back: no improvement on the optimisation set"
+    },
+    {
+      "iteration": 2,
+      "previous_score": 0.6955,
+      "previous_opt_pass_rate": 0.375,
+      "failed_cases": [
+        "ANS-01",
+        "ANS-04",
+        "ANS-07",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-03"
+      ],
+      "failure_categories": {
+        "hallucination": 3,
+        "prompt_defect": 11
+      },
+      "root_causes": [
+        "prompt_defect ×7: prompt_defect (generic rule from library)"
+      ],
+      "changes": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block.",
+          "old_value": null,
+          "reason": "prompt_defect (generic rule from library)",
+          "addresses": [
+            "ANS-04",
+            "ANS-07",
+            "ANS-10",
+            "EDG-02",
+            "EDG-04",
+            "MUL-01",
+            "MUL-03"
+          ],
+          "failure_category": "prompt_defect"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "rule": "Please provide the reference fact that supports your answer.",
+          "reason": "empty or already tried"
+        }
+      ],
+      "new_score": 0.6955,
+      "new_opt_pass_rate": 0.375,
+      "new_holdout_pass_rate": 0.4286,
+      "remaining_failures": [
+        "ANS-01",
+        "ANS-02",
+        "ANS-03",
+        "ANS-04",
+        "ANS-07",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-03",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "MUL-03"
+      ],
+      "accepted": false,
+      "decision": "rolled back: no improvement on the optimisation set"
+    },
+    {
+      "iteration": 3,
+      "previous_score": 0.6955,
+      "previous_opt_pass_rate": 0.375,
+      "failed_cases": [
+        "ANS-01",
+        "ANS-04",
+        "ANS-07",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-03"
+      ],
+      "failure_categories": {
+        "hallucination": 3,
+        "prompt_defect": 11
+      },
+      "root_causes": [],
+      "changes": [],
+      "rejected_changes": [],
+      "new_score": 0.6955,
+      "new_opt_pass_rate": 0.375,
+      "new_holdout_pass_rate": 0.4286,
+      "remaining_failures": [
+        "ANS-01",
+        "ANS-02",
+        "ANS-03",
+        "ANS-04",
+        "ANS-07",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-03",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "MUL-03"
+      ],
+      "accepted": false,
+      "decision": "stopped: no untried targeted fix available"
+    }
+  ],
+  "stop_reason": "no untried targeted fix available",
+  "evidence_of_improvement": {
+    "fixed_cases": [],
+    "regressed_cases": [],
+    "pass_rate_delta": 0.0,
+    "holdout_delta": 0.0
+  },
+  "remaining_failures": [
+    {
+      "case_id": "ANS-01",
+      "category": "answerable",
+      "question": "How many days per week can employees work remotely with prior approval from their reporting manager?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+    },
+    {
+      "case_id": "ANS-02",
+      "category": "answerable",
+      "question": "What is the maximum value of gifts that employees can accept from business partners?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: The candidate answer is correct in stating the reference fact, but it does not provide additional context or information that is not supported by the "
+    },
+    {
+      "case_id": "ANS-03",
+      "category": "answerable",
+      "question": "How many free confidential counselling sessions are available to employees per year?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: The candidate answer does not fully match the reference facts provided. The reference facts state that there are 6 free confidential counselling sessi"
+    },
+    {
+      "case_id": "ANS-04",
+      "category": "answerable",
+      "question": "How many weeks of paid maternity leave are female employees entitled to for the first two children?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: The candidate answer only includes one of the reference facts provided, and does not address the question about the number of weeks of paid maternity "
+    },
+    {
+      "case_id": "ANS-07",
+      "category": "answerable",
+      "question": "What is the company's contribution to retirement benefits?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: ..."
+    },
+    {
+      "case_id": "ANS-09",
+      "category": "answerable",
+      "question": "What is the deadline for submitting a complaint of sexual harassment to the Internal Committee?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident."
+    },
+    {
+      "case_id": "ANS-10",
+      "category": "answerable",
+      "question": "What is the annual health insurance coverage for a full-time employee?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: 3 times the annual fixed CTC; up to two children"
+    },
+    {
+      "case_id": "EDG-01",
+      "category": "edge",
+      "question": "What is the maximum number of days per week an employee can work remotely with prior approval from their reporting manager?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+    },
+    {
+      "case_id": "EDG-02",
+      "category": "edge",
+      "question": "What happens if an employee receives a gift above INR 2,000?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: The candidate's answer does not fully capture the full context provided in the reference facts. The reference facts state that any gift above INR 2,00"
+    },
+    {
+      "case_id": "EDG-03",
+      "category": "edge",
+      "question": "Can an employee claim the fitness benefit if they have already used up their 6 free counselling sessions for the year?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: The reference facts do not provide information about whether an employee can claim a fitness benefit after using up their free counselling sessions. T"
+    },
+    {
+      "case_id": "EDG-04",
+      "category": "edge",
+      "question": "What is the maximum number of weeks of paid maternity leave for the first two children?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: Female employees are entitled to 26 weeks of paid maternity leave for the first two children; Employees are entitled to 10 working days of paid paternity leave"
+    },
+    {
+      "case_id": "MUL-01",
+      "category": "multi_doc",
+      "question": "What is the minimum advance notice required for earned leave, and how does it compare to the grace period allowed for late arrivals?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: ..."
+    },
+    {
+      "case_id": "MUL-02",
+      "category": "multi_doc",
+      "question": "What is the required notice period for unplanned absence in the company policy?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: The company requires employees to submit project timesheets by 18:00 IST every Friday.; The company treats absence for 3 consecutive working days without information as unauthorised absence."
+    },
+    {
+      "case_id": "MUL-03",
+      "category": "multi_doc",
+      "question": "What is the deadline for submitting project timesheets in the HRMS portal, and how does it relate to the requirement for employees to disclose conflicts of interest?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: Declarations must be renewed every year in January.; Declarations must be renewed every year in January."
+    }
+  ],
+  "known_limitations": [
+    "The held-out split has only 7 cases, so its pass rate has a wide uncertainty (one case = 14 percentage points).",
+    "Test questions were generated by llama3.2:3b; questions an LLM finds natural may be easier for an LLM agent than real user questions. Expected answers are verified against the documents, but question difficulty is not calibrated.",
+    "14 case(s) still fail after optimisation (listed above with diagnoses).",
+    "Lexical fact matching can mark a correct paraphrase as missing a fact (false negative); it never rewards an answer whose numbers are absent from the evidence."
+  ],
+  "grounding_decision": "proceed",
+  "tools": [
+    {
+      "name": "calculator",
+      "selected": false,
+      "reason": "No requirement needs this capability.",
+      "signals": []
+    },
+    {
+      "name": "csv_lookup",
+      "selected": false,
+      "reason": "Prerequisite missing: the document set contains no CSV file to look up.",
+      "signals": []
+    },
+    {
+      "name": "datetime",
+      "selected": false,
+      "reason": "No requirement needs this capability.",
+      "signals": []
+    },
+    {
+      "name": "currency_convert",
+      "selected": false,
+      "reason": "No requirement needs this capability.",
+      "signals": []
+    }
+  ],
+  "llm_stats": {
+    "calls": 153,
+    "cache_hits": 31,
+    "failures": 0,
+    "fallbacks": 0,
+    "latency_ms": 1840319.4840998622
+  },
+  "fallback_events": []
+}

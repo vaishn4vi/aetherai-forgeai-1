@@ -1,0 +1,27 @@
+part_number,part_name,category,compatible_engine,supplier,unit_price,currency,lead_time_days,stock_qty,min_order_qty,class_certification
+MP-4410,Fuel injector nozzle,Fuel system,MAN B&W 6S50MC-C,NordMarine Spares,1840,USD,21,14,2,DNV
+MP-4411,Fuel injection pump plunger,Fuel system,MAN B&W 6S50MC-C,NordMarine Spares,3260,USD,35,4,1,DNV
+MP-4410,Fuel injector nozzle,Fuel system,MAN B&W 6S50MC-C,Arabian Sea Marine Supply,1695,USD,28,30,4,BV
+WT-2201,Cylinder liner O-ring set,Cylinder unit,Wartsila 6L32,HarbourTech GmbH,212,EUR,10,120,10,ABS
+WT-2205,Piston ring set,Cylinder unit,Wartsila 6L32,HarbourTech GmbH,1475,EUR,18,16,2,ABS
+WT-2205,Piston ring set,Cylinder unit,Wartsila 6L32,NordMarine Spares,1610,USD,25,6,1,DNV
+CP-1180,Centrifugal pump mechanical seal,Pumps,Alfa Laval / generic,Arabian Sea Marine Supply,385,USD,7,48,2,BV
+CP-1181,Centrifugal pump impeller 250mm,Pumps,Alfa Laval / generic,Arabian Sea Marine Supply,920,USD,14,9,1,BV
+CP-1180,Centrifugal pump mechanical seal,Pumps,Alfa Laval / generic,HarbourTech GmbH,349,EUR,12,22,2,ABS
+TC-7702,Turbocharger cartridge assembly,Turbocharger,ABB A165-L,HarbourTech GmbH,18900,EUR,45,1,1,ABS
+TC-7705,Turbocharger nozzle ring,Turbocharger,ABB A165-L,HarbourTech GmbH,6450,EUR,30,3,1,ABS
+TC-7702,Turbocharger cartridge assembly,Turbocharger,ABB A165-L,NordMarine Spares,21400,USD,38,2,1,DNV
+PU-3307,Purifier bowl disc stack,Separators,Alfa Laval S-type,Arabian Sea Marine Supply,2750,USD,21,5,1,BV
+PU-3310,Purifier gravity disc kit,Separators,Alfa Laval S-type,Arabian Sea Marine Supply,168,USD,7,60,5,BV
+AC-5520,Air compressor valve plate kit,Compressed air,Sperre HV2/200,NordMarine Spares,640,USD,14,18,2,DNV
+AC-5521,Air compressor piston ring set,Compressed air,Sperre HV2/200,NordMarine Spares,455,USD,14,11,2,DNV
+EL-9001,Generator AVR module,Electrical,Stamford HC5,HarbourTech GmbH,1290,EUR,20,7,1,ABS
+EL-9004,Main switchboard ACB trip unit,Electrical,Generic 3200A ACB,HarbourTech GmbH,3380,EUR,40,2,1,ABS
+HX-6100,Plate heat exchanger gasket set,Cooling,Alfa Laval M10,Arabian Sea Marine Supply,510,USD,10,25,2,BV
+HX-6102,Plate heat exchanger plate (titanium),Cooling,Alfa Laval M10,Arabian Sea Marine Supply,295,USD,10,80,10,BV
+ST-8803,Steering gear hydraulic seal kit,Steering,Rolls-Royce SR642,NordMarine Spares,1120,USD,21,6,1,DNV
+ST-8805,Steering gear pump cartridge,Steering,Rolls-Royce SR642,NordMarine Spares,4870,USD,42,1,1,DNV
+LO-4040,Lube oil filter element,Lubrication,Boll & Kirch 6.48,Arabian Sea Marine Supply,74,USD,5,300,20,BV
+LO-4040,Lube oil filter element,Lubrication,Boll & Kirch 6.48,HarbourTech GmbH,69,EUR,9,150,24,ABS
+SF-1201,Fire pump suction valve,Safety,Generic DN150,Arabian Sea Marine Supply,860,USD,18,4,1,BV
+SF-1206,CO2 system pilot cylinder valve,Safety,Generic CO2,NordMarine Spares,540,USD,12,10,1,DNV

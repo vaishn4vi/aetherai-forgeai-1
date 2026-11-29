@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.cache/
+uploads/
+.pytest_cache/
+.streamlit/secrets.toml
+*.egg-info/
+# runs/ IS committed (demo evidence); only scratch runs are ignored:
+runs/*
+!runs/README.md
+!runs/hr_policy_demo/
+!runs/procurement_demo/

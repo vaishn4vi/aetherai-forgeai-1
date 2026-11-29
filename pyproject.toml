@@ -1,0 +1,9 @@
+[project]
+name = "aetherai"
+version = "1.0.0"
+description = "AetherAI – ForgeAI: the agent factory that builds, evaluates and improves document-grounded agents"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

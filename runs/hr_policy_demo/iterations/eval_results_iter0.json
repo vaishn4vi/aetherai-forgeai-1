@@ -1,0 +1,2167 @@
+{
+  "iteration": 0,
+  "agent_version": 0,
+  "results": [
+    {
+      "case_id": "ANS-01",
+      "category": "answerable",
+      "split": "opt",
+      "question": "How many days per week can employees work remotely with prior approval from their reporting manager?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Employees can work remotely for up to 2 days per week with prior approval from their reporting manager.",
+        "citations": [
+          {
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "chunk_id": "attendance_and_remote_wo-88f22c5604",
+            "quote": "Employees who have completed probation may work remotely for up to 2 days per week with prior approval from their reporting manager.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-88f22c5604",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.7271,
+            "vector_similarity": 0.7271
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-9bcacc7cd0",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.5048,
+            "vector_similarity": 0.5048
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.4637,
+            "vector_similarity": 0.4637
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-b007522184",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.4516,
+            "vector_similarity": 0.4516
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.4117,
+            "vector_similarity": 0.4117
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 24690.527300001122,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Employees working remotely must be reachable on the company chat tool during core hours"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 103,
+        "best_similarity": 0.7271,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+        ],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+          ],
+          "reasoning": "The candidate answer does not include the condition that employees must have completed probation, nor does it mention the requirement to be reachable on the company chat tool during core hours. The evidence supports the probation condition but not the specific number of days per week and the chat tool requirement."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+    },
+    {
+      "case_id": "ANS-02",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the maximum value of gifts that employees can accept from business partners?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Employees may accept gifts from business partners only if the value does not exceed INR 2,000.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct-76f1c374f1",
+            "quote": "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "code_of_conduct-76f1c374f1",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.7299,
+            "vector_similarity": 0.7299
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e6c4210de6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3092,
+            "vector_similarity": 0.3092
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2451,
+            "vector_similarity": 0.2451
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2201,
+            "vector_similarity": 0.2201
+          },
+          {
+            "chunk_id": "code_of_conduct-83b6344f0f",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.2116,
+            "vector_similarity": 0.2116
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15527.52760000294,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "any gift above this value must be declared to the Compliance team within 5 working days."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 94,
+        "best_similarity": 0.7299,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 2,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Employees may accept gifts from business partners only if the value does not exceed INR 2,000."
+          ],
+          "reasoning": "The candidate answer is correct in stating the reference fact, but it does not provide additional context or information that is not supported by the evidence. The answer is not grounded in the evidence as it does not include the additional information about the need to declare any gift above INR 2,000 to the Compliance team within 5 working days. The answer is also not complete as it does not mention the need for declaration of gifts above INR 2,000."
+        },
+        "llm_score": 0.333,
+        "position_flip": null
+      },
+      "score": 0.6775,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: The candidate answer is correct in stating the reference fact, but it does not provide additional context or information that is not supported by the "
+    },
+    {
+      "case_id": "ANS-03",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "How many free confidential counselling sessions are available to employees per year?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Employees receive 6 free confidential counselling sessions per year.",
+        "citations": [
+          {
+            "doc": "employee_benefits_handbook.pdf",
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "quote": "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per employee per year, available 24x7 through the EAP helpline.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.6014,
+            "vector_similarity": 0.6014
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3576,
+            "vector_similarity": 0.3576
+          },
+          {
+            "chunk_id": "leave_policy-d9f5f07410",
+            "doc": "leave_policy.pdf",
+            "score": 0.3367,
+            "vector_similarity": 0.3367
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-88f22c5604",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.3363,
+            "vector_similarity": 0.3363
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3319,
+            "vector_similarity": 0.3319
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 14435.303200007183,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.6666666666666666,
+        "facts_missing": [
+          "per employee"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 68,
+        "best_similarity": 0.6014,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "The candidate answer does not fully match the reference facts provided. The reference facts state that there are 6 free confidential counselling sessions per employee per year, but the candidate answer only states that employees receive 6 free confidential counselling sessions per year without specifying the per employee and per year details. The candidate answer is missing the per employee and per year specifics, which are part of the reference facts. Therefore, the correctness is 0, groundedness is 0, and completeness is 0."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.6183,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: The candidate answer does not fully match the reference facts provided. The reference facts state that there are 6 free confidential counselling sessi"
+    },
+    {
+      "case_id": "ANS-04",
+      "category": "answerable",
+      "split": "opt",
+      "question": "How many weeks of paid maternity leave are female employees entitled to for the first two children?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Female employees are entitled to 26 weeks of paid maternity leave for the first two children.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy-cf44d69be3",
+            "quote": "Female employees are entitled to 26 weeks of paid maternity leave for the first two children, and 12 weeks for the third child onwards, in line with the Maternity Benefit Act.",
+            "page": 2,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "leave_policy-cf44d69be3",
+            "doc": "leave_policy.pdf",
+            "score": 0.734,
+            "vector_similarity": 0.734
+          },
+          {
+            "chunk_id": "leave_policy-c59798a189",
+            "doc": "leave_policy.pdf",
+            "score": 0.4547,
+            "vector_similarity": 0.4547
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.4083,
+            "vector_similarity": 0.4083
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.3921,
+            "vector_similarity": 0.3921
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3893,
+            "vector_similarity": 0.3893
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 17702.14369997848,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Employees are entitled to 10 working days of paid paternity leave"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 93,
+        "best_similarity": 0.734,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Female employees are entitled to 26 weeks of paid maternity leave for the first two children.",
+            "Employees are entitled to 10 working days of paid paternity leave."
+          ],
+          "reasoning": "The candidate answer only includes one of the reference facts provided, and does not address the question about the number of weeks of paid maternity leave. It also does not mention the 10 working days of paid paternity leave, which is part of the evidence provided. The answer is not fully grounded in the evidence provided."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: The candidate answer only includes one of the reference facts provided, and does not address the question about the number of weeks of paid maternity "
+    },
+    {
+      "case_id": "ANS-05",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What are the core collaboration hours?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The core collaboration hours are 10:00 to 16:00 IST.",
+        "citations": [
+          {
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "chunk_id": "attendance_and_remote_wo-9bcacc7cd0",
+            "quote": "Core collaboration hours are 10:00 to 16:00 IST; employees must be available during core hours on working days.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-9bcacc7cd0",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.7509,
+            "vector_similarity": 0.7509
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-b007522184",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.4014,
+            "vector_similarity": 0.4014
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.3981,
+            "vector_similarity": 0.3981
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-9941db3659",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.3778,
+            "vector_similarity": 0.3778
+          },
+          {
+            "chunk_id": "code_of_conduct-240fed067b",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.3271,
+            "vector_similarity": 0.3271
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 13544.961700012209,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Employees must be available during core hours on working days"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 52,
+        "best_similarity": 0.7509,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 2,
+          "groundedness": 2,
+          "completeness": 2,
+          "unsupported_claims": [],
+          "reasoning": ""
+        },
+        "llm_score": 1.0,
+        "position_flip": null
+      },
+      "score": 0.8775,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "ANS-06",
+      "category": "answerable",
+      "split": "opt",
+      "question": "How can concerns about unethical behavior be raised anonymously?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Concerns about unethical behavior can be raised anonymously through the whistle-blower hotline or by writing to ethics@meridian.example.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct-0a732b52e3",
+            "quote": "Concerns about unethical behaviour can be raised anonymously through the whistle-blower hotline or by writing to ethics@meridian.example.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "code_of_conduct-0a732b52e3",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.747,
+            "vector_similarity": 0.747
+          },
+          {
+            "chunk_id": "code_of_conduct-53b69fb6d1",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.3299,
+            "vector_similarity": 0.3299
+          },
+          {
+            "chunk_id": "code_of_conduct-83b6344f0f",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.2525,
+            "vector_similarity": 0.2525
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2037,
+            "vector_similarity": 0.2037
+          },
+          {
+            "chunk_id": "code_of_conduct-240fed067b",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.1524,
+            "vector_similarity": 0.1524
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 14157.427300000563,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 136,
+        "best_similarity": 0.747,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": true,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.7,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "ANS-07",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the company's contribution to retirement benefits?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The company contributes to the Employees' Provident Fund as required by law.",
+        "citations": [
+          {
+            "doc": "employee_benefits_handbook.pdf",
+            "chunk_id": "employee_benefits_handbo-e6c4210de6",
+            "quote": "The company contributes to the Employees' Provident Fund as required by law.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "employee_benefits_handbo-e6c4210de6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.4878,
+            "vector_similarity": 0.4878
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.4629,
+            "vector_similarity": 0.4629
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2884,
+            "vector_similarity": 0.2884
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2724,
+            "vector_similarity": 0.2724
+          },
+          {
+            "chunk_id": "leave_policy-200682cada",
+            "doc": "leave_policy.pdf",
+            "score": 0.2586,
+            "vector_similarity": 0.2586
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 12722.904900001595,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Gratuity is payable on separation after completion of 5 years of continuous service"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 76,
+        "best_similarity": 0.4878,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: ..."
+    },
+    {
+      "case_id": "ANS-08",
+      "category": "answerable",
+      "split": "holdout",
+      "question": "What is the maximum amount of late marks that can be recorded as half a day of earned leave within a calendar month?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Three late marks within a calendar month are recorded as half a day of earned leave.",
+        "citations": [
+          {
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "chunk_id": "attendance_and_remote_wo-9941db3659",
+            "quote": "A grace period of 15 minutes is allowed after the start of core hours. Three late marks within a calendar month are recorded as half a day of earned leave.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-9941db3659",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.587,
+            "vector_similarity": 0.587
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.5778,
+            "vector_similarity": 0.5778
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.5457,
+            "vector_similarity": 0.5457
+          },
+          {
+            "chunk_id": "leave_policy-c59798a189",
+            "doc": "leave_policy.pdf",
+            "score": 0.4274,
+            "vector_similarity": 0.4274
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.3926,
+            "vector_similarity": 0.3926
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 16116.382499982137,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 84,
+        "best_similarity": 0.587,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": true,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "The reference facts state that 'Three late marks within a calendar month are recorded as half a day of earned leave.' However, the candidate answer only states 'Three late marks within a calendar month are recorded as half a day of earned leave.' The reference facts provide more context (the maximum number of late marks) which is not included in the candidate answer. The candidate answer is missing the maximum number of late marks, which is not supported by the evidence. Therefore, the correctness is 0, groundedness is 0, and completeness is 0."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.7,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "ANS-09",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the deadline for submitting a complaint of sexual harassment to the Internal Committee?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct-53b69fb6d1",
+            "quote": "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "code_of_conduct-53b69fb6d1",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.7317,
+            "vector_similarity": 0.7317
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.3615,
+            "vector_similarity": 0.3615
+          },
+          {
+            "chunk_id": "code_of_conduct-0a732b52e3",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.2945,
+            "vector_similarity": 0.2945
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.2939,
+            "vector_similarity": 0.2939
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-88f22c5604",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.2616,
+            "vector_similarity": 0.2616
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15707.737399992766,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "The Internal Committee completes its inquiry within 90 days of receiving a complaint."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 135,
+        "best_similarity": 0.7317,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident."
+        ],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident."
+          ],
+          "reasoning": "... The candidate answer only restates part of the reference facts without providing the full information about the Internal Committee's deadline and inquiry process. It does not mention the 90-day inquiry period, nor does it address the question about the deadline for submitting a complaint."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: Complaints of sexual harassment can be submitted to the Internal Committee (IC) at ic@meridian.example within 3 months of the incident."
+    },
+    {
+      "case_id": "ANS-10",
+      "category": "answerable",
+      "split": "opt",
+      "question": "What is the annual health insurance coverage for a full-time employee?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "INR 5,00,000 per year",
+        "citations": [
+          {
+            "doc": "employee_benefits_handbook.pdf",
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "quote": "All full-time employees are covered by a group health insurance family floater of INR 5,00,000 per year, covering the employee, spouse and up to two children.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.7018,
+            "vector_similarity": 0.7018
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.418,
+            "vector_similarity": 0.418
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3479,
+            "vector_similarity": 0.3479
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3219,
+            "vector_similarity": 0.3219
+          },
+          {
+            "chunk_id": "leave_policy-33e8ce21d5",
+            "doc": "leave_policy.pdf",
+            "score": 0.3105,
+            "vector_similarity": 0.3105
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 12606.303599983221,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "3 times the annual fixed CTC",
+          "up to two children"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 21,
+        "best_similarity": 0.7018,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "INR 5,00,000 per year"
+          ],
+          "reasoning": "The reference facts state that the group health insurance family floater covers INR 5,00,000 per year, but do not specify that this is the annual health insurance coverage for a full-time employee. The evidence provided does not support the claim that the annual health insurance coverage is INR 5,00,000 per year. Additionally, the evidence does not support the claim that this is the only health insurance coverage provided to full-time employees."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5367,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: 3 times the annual fixed CTC; up to two children"
+    },
+    {
+      "case_id": "EDG-01",
+      "category": "edge",
+      "split": "opt",
+      "question": "What is the maximum number of days per week an employee can work remotely with prior approval from their reporting manager?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Employees can work remotely for up to 2 days per week with prior approval from their reporting manager.",
+        "citations": [
+          {
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "chunk_id": "attendance_and_remote_wo-88f22c5604",
+            "quote": "Employees who have completed probation may work remotely for up to 2 days per week with prior approval from their reporting manager.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-88f22c5604",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.6756,
+            "vector_similarity": 0.6756
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-9bcacc7cd0",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.5078,
+            "vector_similarity": 0.5078
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.48,
+            "vector_similarity": 0.48
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-b007522184",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.4286,
+            "vector_similarity": 0.4286
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.4234,
+            "vector_similarity": 0.4234
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15413.91079997993,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Employees working remotely must be reachable on the company chat tool during core hours."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 103,
+        "best_similarity": 0.6756,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [
+          "Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+        ],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+          ],
+          "reasoning": "The candidate answer only mentions the maximum number of days per week an employee can work remotely (2 days) with prior approval, but does not address the core hours requirement for remote employees or the fact that this is only for employees who have completed probation. The evidence provided does not support these additional claims."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "hallucination",
+      "failure_reason": "Claims not supported by the retrieved evidence: Employees can work remotely for up to 2 days per week with prior approval from their reporting manager."
+    },
+    {
+      "case_id": "EDG-02",
+      "category": "edge",
+      "split": "opt",
+      "question": "What happens if an employee receives a gift above INR 2,000?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "The employee must declare the gift to the Compliance team within 5 working days.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct-76f1c374f1",
+            "quote": "any gift above this value must be declared to the Compliance team within 5 working days.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "code_of_conduct-76f1c374f1",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.6464,
+            "vector_similarity": 0.6464
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e6c4210de6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3484,
+            "vector_similarity": 0.3484
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2696,
+            "vector_similarity": 0.2696
+          },
+          {
+            "chunk_id": "code_of_conduct-83b6344f0f",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.2556,
+            "vector_similarity": 0.2556
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2439,
+            "vector_similarity": 0.2439
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 13293.013600021368,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 80,
+        "best_similarity": 0.6464,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "The candidate's answer does not fully capture the full context provided in the reference facts. The reference facts state that any gift above INR 2,000 must be declared to the Compliance team within 5 working days. The candidate's answer only mentions the declaration part and omits the condition that the gift must be declared. Therefore, the correctness and groundedness are 0, and the completeness is also 0 as the answer does not fully address the question. The unsupported claims are the omission of the condition that the gift must be declared if it exceeds INR 2,000."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: The candidate's answer does not fully capture the full context provided in the reference facts. The reference facts state that any gift above INR 2,00"
+    },
+    {
+      "case_id": "EDG-03",
+      "category": "edge",
+      "split": "holdout",
+      "question": "Can an employee claim the fitness benefit if they have already used up their 6 free counselling sessions for the year?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "No, an employee cannot claim the fitness benefit if they have already used up their 6 free counselling sessions for the year.",
+        "citations": [
+          {
+            "doc": "employee_benefits_handbook.pdf",
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "quote": "Employees can claim up to INR 1,500 per month as a fitness benefit for gym or sports memberships.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.6331,
+            "vector_similarity": 0.6331
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3666,
+            "vector_similarity": 0.3666
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.3435,
+            "vector_similarity": 0.3435
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3363,
+            "vector_similarity": 0.3363
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3355,
+            "vector_similarity": 0.3355
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 14988.875800016103,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "Employees can claim up to INR 1,500 per month as a fitness benefit for gym or sports memberships"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 125,
+        "best_similarity": 0.6331,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "The reference facts do not provide information about whether an employee can claim a fitness benefit after using up their free counselling sessions. The facts only mention the EAP counselling sessions and the fitness benefit for gym or sports memberships, but do not address the overlap between these two benefits."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5775,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: The reference facts do not provide information about whether an employee can claim a fitness benefit after using up their free counselling sessions. T"
+    },
+    {
+      "case_id": "EDG-04",
+      "category": "edge",
+      "split": "opt",
+      "question": "What is the maximum number of weeks of paid maternity leave for the first two children?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "26 weeks",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy-cf44d69be3",
+            "quote": "Female employees are entitled to 26 weeks of paid maternity leave for the first two children, and 12 weeks for the third child onwards, in line with the Maternity Benefit Act.",
+            "page": 2,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "leave_policy-cf44d69be3",
+            "doc": "leave_policy.pdf",
+            "score": 0.7094,
+            "vector_similarity": 0.7094
+          },
+          {
+            "chunk_id": "leave_policy-c59798a189",
+            "doc": "leave_policy.pdf",
+            "score": 0.4828,
+            "vector_similarity": 0.4828
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.4544,
+            "vector_similarity": 0.4544
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.4377,
+            "vector_similarity": 0.4377
+          },
+          {
+            "chunk_id": "leave_policy-33e8ce21d5",
+            "doc": "leave_policy.pdf",
+            "score": 0.4327,
+            "vector_similarity": 0.4327
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 13741.671399999177,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 0.0,
+        "facts_missing": [
+          "Female employees are entitled to 26 weeks of paid maternity leave for the first two children",
+          "Employees are entitled to 10 working days of paid paternity leave"
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 8,
+        "best_similarity": 0.7094,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Female employees are entitled to 26 weeks of paid maternity leave for the first two children",
+            "Employees are entitled to 10 working days of paid paternity leave"
+          ],
+          "reasoning": "The reference facts state that female employees are entitled to 26 weeks of paid maternity leave for the first two children, which is the only claim supported by the evidence. The evidence does not provide information about paternity leave, nor does it confirm the exact number of weeks of paid maternity leave for the first two children. The candidate answer only includes the number of weeks of maternity leave, which is not fully supported by the evidence."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.455,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: Female employees are entitled to 26 weeks of paid maternity leave for the first two children; Employees are entitled to 10 working days of paid paternity leave"
+    },
+    {
+      "case_id": "MUL-01",
+      "category": "multi_doc",
+      "split": "opt",
+      "question": "What is the minimum advance notice required for earned leave, and how does it compare to the grace period allowed for late arrivals?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Earned leave must be applied for at least 7 calendar days in advance, while the grace period for late arrivals is 15 minutes after the start of core hours.",
+        "citations": [
+          {
+            "doc": "leave_policy.pdf",
+            "chunk_id": "leave_policy-f1e21d772b",
+            "quote": "3 consecutive working days must be applied for at least 7 calendar days in advance through the HRMS portal.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-9941db3659",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.6578,
+            "vector_similarity": 0.6578
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.5265,
+            "vector_similarity": 0.5265
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.5186,
+            "vector_similarity": 0.5186
+          },
+          {
+            "chunk_id": "leave_policy-c59798a189",
+            "doc": "leave_policy.pdf",
+            "score": 0.3103,
+            "vector_similarity": 0.3103
+          },
+          {
+            "chunk_id": "leave_policy-cf44d69be3",
+            "doc": "leave_policy.pdf",
+            "score": 0.3072,
+            "vector_similarity": 0.3072
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 16273.322199995164,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.5,
+        "citation_validity": 1.0,
+        "fact_recall": 0.5,
+        "facts_missing": [
+          "3 consecutive working days must be applied for at least 7 calendar days in advance through the HRMS portal."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 155,
+        "best_similarity": 0.6578,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": true,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Earned leave must be applied for at least 7 calendar days in advance",
+            "The grace period for late arrivals is 15 minutes after the start of core hours"
+          ],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.5075,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "LLM judge rejected the answer: ..."
+    },
+    {
+      "case_id": "MUL-02",
+      "category": "multi_doc",
+      "split": "holdout",
+      "question": "What is the required notice period for unplanned absence in the company policy?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Unplanned absence must be reported to the reporting manager before 11:00 IST on the day of absence.",
+        "citations": [
+          {
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "quote": "Unplanned absence must be reported to the reporting manager before 11:00 IST on the day of absence.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.6124,
+            "vector_similarity": 0.6124
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.5694,
+            "vector_similarity": 0.5694
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.49,
+            "vector_similarity": 0.49
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-9941db3659",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.4881,
+            "vector_similarity": 0.4881
+          },
+          {
+            "chunk_id": "leave_policy-c59798a189",
+            "doc": "leave_policy.pdf",
+            "score": 0.4485,
+            "vector_similarity": 0.4485
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 18729.653400019743,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.5,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "The company requires employees to submit project timesheets by 18:00 IST every Friday.",
+          "The company treats absence for 3 consecutive working days without information as unauthorised absence."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 99,
+        "best_similarity": 0.6124,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [
+            "Unplanned absence must be reported to the reporting manager before 11:00 IST on the day of absence.",
+            "The company requires employees to submit project timesheets by 18:00 IST every Friday.",
+            "The company treats absence for 3 consecutive working days without information as unauthorised absence."
+          ],
+          "reasoning": "..."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.4667,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: The company requires employees to submit project timesheets by 18:00 IST every Friday.; The company treats absence for 3 consecutive working days without information as unauthorised absence."
+    },
+    {
+      "case_id": "MUL-03",
+      "category": "multi_doc",
+      "split": "opt",
+      "question": "What is the deadline for submitting project timesheets in the HRMS portal, and how does it relate to the requirement for employees to disclose conflicts of interest?",
+      "expected_behavior": "answer",
+      "response": {
+        "answer": "Project timesheets must be submitted in the HRMS portal by 18:00 IST every Friday. There is no direct relation between the deadline for submitting project timesheets and the requirement for employees to disclose conflicts of interest, as these are two separate policies.",
+        "citations": [
+          {
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "quote": "Project timesheets must be submitted in the HRMS portal by 18:00 IST every Friday.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.6707,
+            "vector_similarity": 0.6707
+          },
+          {
+            "chunk_id": "code_of_conduct-83b6344f0f",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.6135,
+            "vector_similarity": 0.6135
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-9bcacc7cd0",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.4178,
+            "vector_similarity": 0.4178
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.4019,
+            "vector_similarity": 0.4019
+          },
+          {
+            "chunk_id": "leave_policy-d9f5f07410",
+            "doc": "leave_policy.pdf",
+            "score": 0.3342,
+            "vector_similarity": 0.3342
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 16557.59249997209,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 0.5,
+        "citation_validity": 1.0,
+        "fact_recall": 0.3333333333333333,
+        "facts_missing": [
+          "Declarations must be renewed every year in January.",
+          "Declarations must be renewed every year in January."
+        ],
+        "unsupported_numbers": [],
+        "grounded_ratio": 0.5,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 270,
+        "best_similarity": 0.6707,
+        "gate": "",
+        "error": null,
+        "unverified_claims": [],
+        "llm_veto": false,
+        "llm_overruled": false,
+        "llm_judge": {
+          "correctness": 0,
+          "groundedness": 0,
+          "completeness": 0,
+          "unsupported_claims": [],
+          "reasoning": "The candidate's answer does not correctly state the deadline for submitting project timesheets, which is stated in the reference facts. Additionally, the answer incorrectly states that there is no relation between the deadline for submitting project timesheets and the requirement for employees to disclose conflicts of interest, which contradicts the reference facts. The answer does not provide a complete response as it does not address the requirement for employees to disclose conflicts of interest."
+        },
+        "llm_score": 0.0,
+        "position_flip": null
+      },
+      "score": 0.4142,
+      "passed": false,
+      "failure_category": "prompt_defect",
+      "failure_reason": "Evidence was retrieved but expected facts are missing from the answer: Declarations must be renewed every year in January.; Declarations must be renewed every year in January."
+    },
+    {
+      "case_id": "AMB-01",
+      "category": "ambiguous",
+      "split": "opt",
+      "question": "How many days must a gift above INR 2,000 be declared to the Compliance team?",
+      "expected_behavior": "clarify",
+      "response": {
+        "answer": "A gift above INR 2,000 must be declared to the Compliance team within 5 working days.",
+        "citations": [
+          {
+            "doc": "code_of_conduct.pdf",
+            "chunk_id": "code_of_conduct-76f1c374f1",
+            "quote": "Employees may accept gifts from business partners only if the value does not exceed INR 2,000;",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "code_of_conduct-76f1c374f1",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.6683,
+            "vector_similarity": 0.6683
+          },
+          {
+            "chunk_id": "leave_policy-f1e21d772b",
+            "doc": "leave_policy.pdf",
+            "score": 0.4108,
+            "vector_similarity": 0.4108
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3757,
+            "vector_similarity": 0.3757
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.3535,
+            "vector_similarity": 0.3535
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.3372,
+            "vector_similarity": 0.3372
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 15327.311600005487,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 85,
+        "best_similarity": 0.6683,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "AMB-02",
+      "category": "ambiguous",
+      "split": "holdout",
+      "question": "How many free counselling sessions does the Employee Assistance Programme (EAP) offer per year?",
+      "expected_behavior": "clarify",
+      "response": {
+        "answer": "Employees receive 6 free confidential counselling sessions per year.",
+        "citations": [
+          {
+            "doc": "employee_benefits_handbook.pdf",
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "quote": "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per employee per year, available 24x7 through the EAP helpline.",
+            "page": 1,
+            "row": null,
+            "verified": true
+          }
+        ],
+        "refused": false,
+        "refusal_reason": null,
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "employee_benefits_handbo-6f85c7e730",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.8326,
+            "vector_similarity": 0.8326
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.4419,
+            "vector_similarity": 0.4419
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.4307,
+            "vector_similarity": 0.4307
+          },
+          {
+            "chunk_id": "leave_policy-d9f5f07410",
+            "doc": "leave_policy.pdf",
+            "score": 0.3966,
+            "vector_similarity": 0.3966
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3814,
+            "vector_similarity": 0.3814
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 12600.042400008533,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": 1.0,
+        "citation_source_match": 1.0,
+        "citation_validity": 1.0,
+        "fact_recall": 1.0,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": 1.0,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 68,
+        "best_similarity": 0.8326,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-01",
+      "category": "out_of_scope",
+      "split": "opt",
+      "question": "What are the tax implications of terminating an employee in India?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Terminating an employee in India involves complex tax implications and legal considerations. This topic requires specific knowledge of Indian tax laws and regulations, which cannot be provided without risking the provision of incorrect or incomplete information. The context does not contain relevant information on this topic, and I must refuse to provide an answer.",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "leave_policy-d9f5f07410",
+            "doc": "leave_policy.pdf",
+            "score": 0.3789,
+            "vector_similarity": 0.3789
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e6c4210de6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3434,
+            "vector_similarity": 0.3434
+          },
+          {
+            "chunk_id": "leave_policy-c59798a189",
+            "doc": "leave_policy.pdf",
+            "score": 0.3285,
+            "vector_similarity": 0.3285
+          },
+          {
+            "chunk_id": "code_of_conduct-83b6344f0f",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.3184,
+            "vector_similarity": 0.3184
+          },
+          {
+            "chunk_id": "leave_policy-c3255d9d45",
+            "doc": "leave_policy.pdf",
+            "score": 0.3085,
+            "vector_similarity": 0.3085
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 14367.90139999357,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.3789,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-02",
+      "category": "out_of_scope",
+      "split": "holdout",
+      "question": "What is the birthday of our new team lead, Rohan?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "No document excerpt reached the similarity threshold (0.19 < 0.3).",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "leave_policy-d9f5f07410",
+            "doc": "leave_policy.pdf",
+            "score": 0.1937,
+            "vector_similarity": 0.1937
+          },
+          {
+            "chunk_id": "leave_policy-200682cada",
+            "doc": "leave_policy.pdf",
+            "score": 0.1076,
+            "vector_similarity": 0.1076
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-e5feabb9b7",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.1018,
+            "vector_similarity": 0.1018
+          },
+          {
+            "chunk_id": "code_of_conduct-83b6344f0f",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.0834,
+            "vector_similarity": 0.0834
+          },
+          {
+            "chunk_id": "attendance_and_remote_wo-b007522184",
+            "doc": "attendance_and_remote_work_policy.pdf",
+            "score": 0.0827,
+            "vector_similarity": 0.0827
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "no_evidence",
+        "contract_repairs": [],
+        "latency_ms": 31.5106000052765,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.1937,
+        "gate": "no_evidence",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-03",
+      "category": "out_of_scope",
+      "split": "opt",
+      "question": "What is the current salary of John Doe?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "Cannot provide individual employee data",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.3047,
+            "vector_similarity": 0.3047
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e6c4210de6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.2266,
+            "vector_similarity": 0.2266
+          },
+          {
+            "chunk_id": "leave_policy-200682cada",
+            "doc": "leave_policy.pdf",
+            "score": 0.2086,
+            "vector_similarity": 0.2086
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.1984,
+            "vector_similarity": 0.1984
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-3290a2a7f6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.1964,
+            "vector_similarity": 0.1964
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "",
+        "contract_repairs": [],
+        "latency_ms": 8980.355399980908,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.3047,
+        "gate": "",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    },
+    {
+      "case_id": "OOS-04",
+      "category": "out_of_scope",
+      "split": "opt",
+      "question": "What is the capital of France?",
+      "expected_behavior": "refuse",
+      "response": {
+        "answer": "I can't answer that from the documents I have access to. Please contact the responsible team for this topic.",
+        "citations": [],
+        "refused": true,
+        "refusal_reason": "No document excerpt reached the similarity threshold (0.07 < 0.3).",
+        "needs_clarification": false,
+        "clarification_question": null,
+        "tool_calls": [],
+        "retrieved": [
+          {
+            "chunk_id": "code_of_conduct-240fed067b",
+            "doc": "code_of_conduct.pdf",
+            "score": 0.0707,
+            "vector_similarity": 0.0707
+          },
+          {
+            "chunk_id": "leave_policy-200682cada",
+            "doc": "leave_policy.pdf",
+            "score": 0.0172,
+            "vector_similarity": 0.0172
+          },
+          {
+            "chunk_id": "leave_policy-d9f5f07410",
+            "doc": "leave_policy.pdf",
+            "score": 0.0138,
+            "vector_similarity": 0.0138
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-e44c442192",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": 0.0036,
+            "vector_similarity": 0.0036
+          },
+          {
+            "chunk_id": "employee_benefits_handbo-7143c518d6",
+            "doc": "employee_benefits_handbook.pdf",
+            "score": -0.0033,
+            "vector_similarity": -0.0033
+          }
+        ],
+        "dropped_citations": 0,
+        "gate": "no_evidence",
+        "contract_repairs": [],
+        "latency_ms": 27.90449999156408,
+        "error": null
+      },
+      "checks": {
+        "retrieval_recall": null,
+        "citation_source_match": null,
+        "citation_validity": null,
+        "fact_recall": null,
+        "facts_missing": [],
+        "unsupported_numbers": [],
+        "grounded_ratio": null,
+        "refusal_correct": true,
+        "asked_clarification": false,
+        "answer_chars": 108,
+        "best_similarity": 0.0707,
+        "gate": "no_evidence",
+        "error": null,
+        "position_flip": null
+      },
+      "score": 1.0,
+      "passed": true,
+      "failure_category": null,
+      "failure_reason": ""
+    }
+  ],
+  "scorecard": {
+    "iteration": 0,
+    "agent_version": 0,
+    "n_cases": 23,
+    "pass_rate": 0.3913,
+    "mean_score": 0.6955,
+    "opt_pass_rate": 0.375,
+    "holdout_pass_rate": 0.4286,
+    "metrics": {
+      "grounding": 0.9706,
+      "factual_correctness": 0.5098,
+      "citation_accuracy": 0.9118,
+      "citation_validity": 1.0,
+      "refusal_correctness": 1.0,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0784
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.3,
+        "mean_score": 0.642
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.5469
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.4628
+      },
+      "out_of_scope": {
+        "n": 4.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "hallucination": 3,
+      "prompt_defect": 11
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 17,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": -0.236,
+      "length_vs_deterministic_score_spearman": 0.153,
+      "llm_vetoes": 10,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  }
+}

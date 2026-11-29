@@ -1,0 +1,589 @@
+{
+  "agent_id": "ship_spare_procurement_assistant_0a4a10",
+  "agent_name": "Ship-Spare Procurement Assistant",
+  "initial_scorecard": {
+    "iteration": 0,
+    "agent_version": 0,
+    "n_cases": 24,
+    "pass_rate": 0.25,
+    "mean_score": 0.5317,
+    "opt_pass_rate": 0.1875,
+    "holdout_pass_rate": 0.375,
+    "metrics": {
+      "grounding": 0.9231,
+      "factual_correctness": 0.3137,
+      "citation_accuracy": 0.6176,
+      "citation_validity": 0.9231,
+      "refusal_correctness": 0.8333,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0256
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 0.5,
+        "mean_score": 0.5
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.5327
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.2319
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.1692
+      },
+      "out_of_scope": {
+        "n": 5.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "prompt_defect": 9,
+      "hallucination": 5,
+      "wrong_refusal": 4
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 13,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": 0.077,
+      "length_vs_deterministic_score_spearman": 0.502,
+      "llm_vetoes": 3,
+      "llm_overruled": 0,
+      "contract_repairs": 0
+    }
+  },
+  "final_scorecard": {
+    "iteration": 2,
+    "agent_version": 2,
+    "n_cases": 24,
+    "pass_rate": 0.3333,
+    "mean_score": 0.5422,
+    "opt_pass_rate": 0.3125,
+    "holdout_pass_rate": 0.375,
+    "metrics": {
+      "grounding": 1.0,
+      "factual_correctness": 0.3137,
+      "citation_accuracy": 0.6765,
+      "citation_validity": 0.9286,
+      "refusal_correctness": 0.8333,
+      "retrieval_quality": 1.0,
+      "llm_judge_mean": 0.0
+    },
+    "by_category": {
+      "ambiguous": {
+        "n": 2.0,
+        "pass_rate": 0.5,
+        "mean_score": 0.5
+      },
+      "answerable": {
+        "n": 10.0,
+        "pass_rate": 0.2,
+        "mean_score": 0.4772
+      },
+      "edge": {
+        "n": 4.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.2888
+      },
+      "multi_doc": {
+        "n": 3.0,
+        "pass_rate": 0.0,
+        "mean_score": 0.3617
+      },
+      "out_of_scope": {
+        "n": 5.0,
+        "pass_rate": 1.0,
+        "mean_score": 1.0
+      }
+    },
+    "failure_counts": {
+      "prompt_defect": 8,
+      "hallucination": 4,
+      "wrong_refusal": 4
+    },
+    "judge_audit": {
+      "judge_model": "qwen2.5:3b",
+      "generator_model": "llama3.2:3b",
+      "same_model_warning": false,
+      "n_llm_judged": 13,
+      "position_flip_rate": null,
+      "length_vs_llm_score_spearman": null,
+      "length_vs_deterministic_score_spearman": 0.776,
+      "llm_vetoes": 4,
+      "llm_overruled": 2,
+      "contract_repairs": 0
+    }
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "previous_score": 0.5317,
+      "previous_opt_pass_rate": 0.1875,
+      "failed_cases": [
+        "ANS-01",
+        "ANS-02",
+        "ANS-03",
+        "ANS-04",
+        "ANS-05",
+        "ANS-06",
+        "ANS-09",
+        "EDG-01",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "AMB-02"
+      ],
+      "failure_categories": {
+        "prompt_defect": 9,
+        "hallucination": 5,
+        "wrong_refusal": 4
+      },
+      "root_causes": [
+        "prompt_defect ×6: prompt_defect (generic rule from library)",
+        "hallucination ×4: Answer contains figures not present in the retrieved context or tool output (3).",
+        "over-refusal ×3"
+      ],
+      "changes": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Before answering, read every context block, include every fact that answers the question, and cite each fact with its context id and an exact quote copied from that block.",
+          "old_value": null,
+          "reason": "prompt_defect (generic rule from library)",
+          "addresses": [
+            "ANS-01",
+            "ANS-04",
+            "ANS-06",
+            "ANS-09",
+            "EDG-02",
+            "AMB-02"
+          ],
+          "failure_category": "prompt_defect"
+        },
+        {
+          "op": "set",
+          "path": "citation_policy.enforce_verified_quotes",
+          "value": true,
+          "old_value": false,
+          "reason": "Answers with figures absent from the context: withhold any answer that cannot be backed by a verified verbatim quote.",
+          "addresses": [
+            "ANS-02",
+            "ANS-03",
+            "ANS-05",
+            "MUL-01"
+          ],
+          "failure_category": "hallucination"
+        },
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Do not provide a refusal response when the answer is not explicitly stated in the context.",
+          "old_value": null,
+          "reason": "over-refusal",
+          "addresses": [
+            "EDG-01",
+            "EDG-04",
+            "MUL-02"
+          ],
+          "failure_category": "wrong_refusal"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "rule": "Provide the minimum order quantity for the specified part, if available.",
+          "reason": "copies wording from eval case ANS-04"
+        }
+      ],
+      "new_score": 0.5371,
+      "new_opt_pass_rate": 0.3125,
+      "new_holdout_pass_rate": 0.375,
+      "remaining_failures": [
+        "ANS-01",
+        "ANS-03",
+        "ANS-04",
+        "ANS-06",
+        "ANS-07",
+        "ANS-08",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-03",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "MUL-03",
+        "AMB-02"
+      ],
+      "accepted": true,
+      "decision": "accepted: optimisation-set result improved"
+    },
+    {
+      "iteration": 2,
+      "previous_score": 0.5371,
+      "previous_opt_pass_rate": 0.3125,
+      "failed_cases": [
+        "ANS-01",
+        "ANS-03",
+        "ANS-04",
+        "ANS-06",
+        "ANS-09",
+        "EDG-01",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "AMB-02"
+      ],
+      "failure_categories": {
+        "prompt_defect": 9,
+        "hallucination": 3,
+        "wrong_refusal": 4
+      },
+      "root_causes": [
+        "hallucination ×3: Claims not supported by the retrieved evidence: The minimum total order value required to receive a 5% volume discount is USD 20,000.",
+        "over-refusal ×2"
+      ],
+      "changes": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Provide warranty period for each supplier, if available, in the context.",
+          "old_value": null,
+          "reason": "Lack of explicit warranty period information for all suppliers",
+          "addresses": [
+            "ANS-03",
+            "MUL-01",
+            "MUL-02"
+          ],
+          "failure_category": "hallucination"
+        },
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Do not provide refusal response when the answer is not explicitly stated in the context.",
+          "old_value": null,
+          "reason": "over-refusal",
+          "addresses": [
+            "EDG-01",
+            "EDG-04"
+          ],
+          "failure_category": "wrong_refusal"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "rule": "Provide the minimum order quantity for the specified part, if available, in the context.",
+          "reason": "copies wording from eval case ANS-04"
+        }
+      ],
+      "new_score": 0.5422,
+      "new_opt_pass_rate": 0.3125,
+      "new_holdout_pass_rate": 0.375,
+      "remaining_failures": [
+        "ANS-01",
+        "ANS-03",
+        "ANS-04",
+        "ANS-06",
+        "ANS-07",
+        "ANS-08",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-03",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "MUL-03",
+        "AMB-02"
+      ],
+      "accepted": true,
+      "decision": "accepted: optimisation-set result improved"
+    },
+    {
+      "iteration": 3,
+      "previous_score": 0.5422,
+      "previous_opt_pass_rate": 0.3125,
+      "failed_cases": [
+        "ANS-01",
+        "ANS-03",
+        "ANS-04",
+        "ANS-06",
+        "ANS-09",
+        "EDG-01",
+        "EDG-02",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "AMB-02"
+      ],
+      "failure_categories": {
+        "prompt_defect": 8,
+        "hallucination": 4,
+        "wrong_refusal": 4
+      },
+      "root_causes": [
+        "hallucination ×4: Claims not supported by the retrieved evidence: The minimum total order value required to receive a 5% volume discount is USD 20,000.",
+        "over-refusal ×2"
+      ],
+      "changes": [
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "Provide a clear definition of the conditions under which discounts are applied, including any specific thresholds or periods.",
+          "old_value": null,
+          "reason": "Lack of clear definition of discount eligibility criteria",
+          "addresses": [
+            "ANS-03",
+            "EDG-02",
+            "MUL-01",
+            "MUL-02"
+          ],
+          "failure_category": "hallucination"
+        },
+        {
+          "op": "append_rule",
+          "path": "prompt_rules",
+          "value": "If any context block contains information that answers the question, answer with what it states and cite it; refuse only when no block is relevant.",
+          "old_value": null,
+          "reason": "wrong_refusal (refused answerable questions) (generic rule from library)",
+          "addresses": [
+            "EDG-01",
+            "EDG-04"
+          ],
+          "failure_category": "wrong_refusal"
+        }
+      ],
+      "rejected_changes": [
+        {
+          "rule": "Provide the minimum order quantity for each part when answering quantity-related questions.",
+          "reason": "copies wording from eval case ANS-04"
+        },
+        {
+          "rule": "Do not provide refusal response when the answer is not explicitly stated in the context.",
+          "reason": "empty or already tried"
+        }
+      ],
+      "new_score": 0.5784,
+      "new_opt_pass_rate": 0.25,
+      "new_holdout_pass_rate": 0.375,
+      "remaining_failures": [
+        "ANS-01",
+        "ANS-03",
+        "ANS-04",
+        "ANS-06",
+        "ANS-07",
+        "ANS-08",
+        "ANS-09",
+        "ANS-10",
+        "EDG-01",
+        "EDG-02",
+        "EDG-03",
+        "EDG-04",
+        "MUL-01",
+        "MUL-02",
+        "MUL-03",
+        "AMB-02"
+      ],
+      "accepted": false,
+      "decision": "rolled back: no improvement on the optimisation set"
+    }
+  ],
+  "stop_reason": "iteration budget exhausted (3 iterations)",
+  "evidence_of_improvement": {
+    "fixed_cases": [
+      "ANS-02",
+      "ANS-05"
+    ],
+    "regressed_cases": [],
+    "pass_rate_delta": 0.0833,
+    "holdout_delta": 0.0
+  },
+  "remaining_failures": [
+    {
+      "case_id": "ANS-01",
+      "category": "answerable",
+      "question": "What is the lead time for the fuel injector nozzles (MP-4410)?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: Parts carry a 6-month warranty; Fuel injector nozzles (MP-4410) must be ordered in multiples of 4"
+    },
+    {
+      "case_id": "ANS-03",
+      "category": "answerable",
+      "question": "What is the minimum total order value required to receive a 5% volume discount?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: The minimum total order value required to receive a 5% volume discount is USD 20,000."
+    },
+    {
+      "case_id": "ANS-04",
+      "category": "answerable",
+      "question": "What is the minimum order quantity for the Purifier bowl disc stack?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: min_order_qty; min_order_qty: 1"
+    },
+    {
+      "case_id": "ANS-06",
+      "category": "answerable",
+      "question": "What is the lead time for the turbocharger cartridge TC-7702?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: Item Part number; Description"
+    },
+    {
+      "case_id": "ANS-07",
+      "category": "answerable",
+      "question": "What is the valid date range for the quotation NM-Q-2026-118?",
+      "failure_category": "wrong_refusal",
+      "reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "ANS-08",
+      "category": "answerable",
+      "question": "What is the minimum order quantity for the Piston ring set part?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: min_order_qty; min_order_qty"
+    },
+    {
+      "case_id": "ANS-09",
+      "category": "answerable",
+      "question": "What is the minimum order quantity for the Centrifugal pump impeller 250mm?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but expected facts are missing from the answer: min_order_qty; min_order_qty: 1"
+    },
+    {
+      "case_id": "ANS-10",
+      "category": "answerable",
+      "question": "What is the lead time for the Turbocharger cartridge assembly part?",
+      "failure_category": "prompt_defect",
+      "reason": "Evidence was retrieved but the answer did not cite the expected source document."
+    },
+    {
+      "case_id": "EDG-01",
+      "category": "edge",
+      "question": "What happens if the quantity of fuel injector nozzles (MP-4410) is not a multiple of 4?",
+      "failure_category": "wrong_refusal",
+      "reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "EDG-02",
+      "category": "edge",
+      "question": "What happens if the payment is made after the 45-day period?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: If the payment is made after the 45-day period, a discount of 3% is not applied"
+    },
+    {
+      "case_id": "EDG-03",
+      "category": "edge",
+      "question": "What happens if the quotation ASM-7781 is issued after the 21-day validity period?",
+      "failure_category": "prompt_defect",
+      "reason": "LLM judge rejected the answer: The reference facts do not provide information about what happens if the quotation ASM-7781 is issued after the 21-day validity period. The facts only"
+    },
+    {
+      "case_id": "EDG-04",
+      "category": "edge",
+      "question": "What happens if the old turbocharger cartridge is not returned within 60 days?",
+      "failure_category": "wrong_refusal",
+      "reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "MUL-01",
+      "category": "multi_doc",
+      "question": "What is the warranty period for parts supplied by HarbourTech compared to ASM-7781?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: HarbourTech GmbH supplies parts with an 18-month warranty; Arabian Sea Marine Supply LLC supplies parts with a 6-month warranty"
+    },
+    {
+      "case_id": "MUL-02",
+      "category": "multi_doc",
+      "question": "What is the difference in warranty period between NordMarine and HarbourTech?",
+      "failure_category": "hallucination",
+      "reason": "Claims not supported by the retrieved evidence: The warranty period for NordMarine is 12 months, while the warranty period for HarbourTech is 6 months."
+    },
+    {
+      "case_id": "MUL-03",
+      "category": "multi_doc",
+      "question": "What is the difference in the validity period of the two quotations?",
+      "failure_category": "wrong_refusal",
+      "reason": "Refused although the expected evidence was in the retrieved context (over-refusal)."
+    },
+    {
+      "case_id": "AMB-02",
+      "category": "ambiguous",
+      "question": "How many days is the quotation valid for?",
+      "failure_category": "prompt_defect",
+      "reason": "Ambiguous question was neither clarified nor answered with the relevant options."
+    }
+  ],
+  "known_limitations": [
+    "The held-out split has only 8 cases, so its pass rate has a wide uncertainty (one case = 12 percentage points).",
+    "Test questions were generated by llama3.2:3b; questions an LLM finds natural may be easier for an LLM agent than real user questions. Expected answers are verified against the documents, but question difficulty is not calibrated.",
+    "Unsupported topics are handled by refusal, not answered: Totals for a given quantity.",
+    "16 case(s) still fail after optimisation (listed above with diagnoses).",
+    "Lexical fact matching can mark a correct paraphrase as missing a fact (false negative); it never rewards an answer whose numbers are absent from the evidence."
+  ],
+  "grounding_decision": "proceed_with_warnings",
+  "tools": [
+    {
+      "name": "calculator",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "calculated",
+        "compare",
+        "quantity",
+        "totals"
+      ]
+    },
+    {
+      "name": "csv_lookup",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "availability",
+        "catalogue",
+        "inventory",
+        "stock",
+        "supplier"
+      ]
+    },
+    {
+      "name": "datetime",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "date",
+        "validity"
+      ]
+    },
+    {
+      "name": "currency_convert",
+      "selected": true,
+      "reason": "Explicitly required by the requirements (calculator, csv_lookup, datetime, currency_convert).",
+      "signals": [
+        "conversion",
+        "currencies",
+        "currency"
+      ]
+    }
+  ],
+  "llm_stats": {
+    "calls": 201,
+    "cache_hits": 28,
+    "failures": 0,
+    "fallbacks": 0,
+    "latency_ms": 2550148.801200033
+  },
+  "fallback_events": []
+}

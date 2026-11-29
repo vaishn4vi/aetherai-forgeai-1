@@ -1,0 +1,88 @@
+{
+  "iteration": 3,
+  "previous_score": 0.5422,
+  "previous_opt_pass_rate": 0.3125,
+  "failed_cases": [
+    "ANS-01",
+    "ANS-03",
+    "ANS-04",
+    "ANS-06",
+    "ANS-09",
+    "EDG-01",
+    "EDG-02",
+    "EDG-04",
+    "MUL-01",
+    "MUL-02",
+    "AMB-02"
+  ],
+  "failure_categories": {
+    "prompt_defect": 8,
+    "hallucination": 4,
+    "wrong_refusal": 4
+  },
+  "root_causes": [
+    "hallucination ×4: Claims not supported by the retrieved evidence: The minimum total order value required to receive a 5% volume discount is USD 20,000.",
+    "over-refusal ×2"
+  ],
+  "changes": [
+    {
+      "op": "append_rule",
+      "path": "prompt_rules",
+      "value": "Provide a clear definition of the conditions under which discounts are applied, including any specific thresholds or periods.",
+      "old_value": null,
+      "reason": "Lack of clear definition of discount eligibility criteria",
+      "addresses": [
+        "ANS-03",
+        "EDG-02",
+        "MUL-01",
+        "MUL-02"
+      ],
+      "failure_category": "hallucination"
+    },
+    {
+      "op": "append_rule",
+      "path": "prompt_rules",
+      "value": "If any context block contains information that answers the question, answer with what it states and cite it; refuse only when no block is relevant.",
+      "old_value": null,
+      "reason": "wrong_refusal (refused answerable questions) (generic rule from library)",
+      "addresses": [
+        "EDG-01",
+        "EDG-04"
+      ],
+      "failure_category": "wrong_refusal"
+    }
+  ],
+  "rejected_changes": [
+    {
+      "rule": "Provide the minimum order quantity for each part when answering quantity-related questions.",
+      "reason": "copies wording from eval case ANS-04"
+    },
+    {
+      "rule": "Do not provide refusal response when the answer is not explicitly stated in the context.",
+      "reason": "empty or already tried"
+    }
+  ],
+  "new_score": 0.5784,
+  "new_opt_pass_rate": 0.25,
+  "new_holdout_pass_rate": 0.375,
+  "remaining_failures": [
+    "ANS-01",
+    "ANS-03",
+    "ANS-04",
+    "ANS-06",
+    "ANS-07",
+    "ANS-08",
+    "ANS-09",
+    "ANS-10",
+    "EDG-01",
+    "EDG-02",
+    "EDG-03",
+    "EDG-04",
+    "MUL-01",
+    "MUL-02",
+    "MUL-03",
+    "AMB-02"
+  ],
+  "accepted": false,
+  "decision": "rolled back: no improvement on the optimisation set"
+}

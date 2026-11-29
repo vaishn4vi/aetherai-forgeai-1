@@ -1,0 +1,18 @@
+{
+  "understood_intent": "The AI-agent needs to compare suppliers for the same part, including totals for a given quantity and prices across currencies, and rank suppliers by past delivery reliability.",
+  "gaps": [
+    "intended audience",
+    "tone",
+    "what must be refused",
+    "required calculations or lookups",
+    "escalation contacts"
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What is the target audience for this ship-spare procurement assistant, e.g. superintendents, purchasing officers, ship captains?",
+      "why": "To understand the user's needs and preferences.",
+      "default_assumption": "Superintendents and purchasing officers"
+    }
+  ]
+}
